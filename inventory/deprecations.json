@@ -6,6 +6,12 @@
       "bundle": "patches/wrangler@4.165.0.patch",
       "sha256": "d044b7020ffc42153fe9e1e8371d3321575d1dcc4a217ff00bf7252c912e15b7",
       "deprecatedAt": "2026-11-28T13:33:43.000Z"
+    },
+    {
+      "selector": "wrangler@4.169.0",
+      "bundle": "patches/wrangler@4.169.0.patch",
+      "sha256": "43b60f0373204af06655431874acf9e2932c30f29545e428f53da3baee661877",
+      "deprecatedAt": "2026-12-03T22:56:53.000Z"
     }
   ]
 }

@@ -14,7 +14,7 @@ consumer; retain their prerequisites, exact versions, notices and local checks.
 | jSquash | AVIF | [Current](packages/jsquash-avif/README.md) · [History](packages/jsquash-avif/HISTORY.md) |
 | Tinypool | Oxfmt | [Current](packages/tinypool/README.md) · [History](packages/tinypool/HISTORY.md) |
 | Oxc | Oxlint, plugins | [Release hold](packages/oxlint/README.md) · [History](packages/oxlint/HISTORY.md) |
-| lxml | MarkItDown DOCX extraction | [Release hold](packages/lxml/README.md) · [History](packages/lxml/HISTORY.md) |
+| lxml | MarkItDown DOCX extraction | [Retired hold](packages/lxml/README.md) · [History](packages/lxml/HISTORY.md) |
 | color-space | npm publication provenance | [Release hold](packages/color-space/README.md) · [History](packages/color-space/HISTORY.md) |
 | zstddec | declaration exports | [Current](packages/zstddec/README.md) · [History](packages/zstddec/HISTORY.md) |
 

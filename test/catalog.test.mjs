@@ -30,8 +30,8 @@ test("published catalog validates local provenance, exact artifacts, series and 
   assert.equal(result.ok,true);
   assert.ok(result.dependencyEntries > 0);
   assert.equal(result.fixes,8);
-  assert.equal(result.packageSeries,6);
-  assert.equal(result.artifacts,78);
+  assert.equal(result.packageSeries,7);
+  assert.equal(result.artifacts,82);
 });
 test("rejects corrupt imported bytes", () => fixture(async (directory) => {
   await writeFile(join(directory,"patches/tinypool@2.2.0.patch"),"corrupt\n");
@@ -68,9 +68,28 @@ test("release holds require the evidence for their own kind", () => fixture(asyn
   await save(directory,"registry.json",value);
   await assert.rejects(verifyCatalog(directory), /Missing required field/);
 }));
+async function pythonHoldFixture(directory) {
+  const registry = await json(directory,"registry.json");
+  const inventory = await json(directory,"inventory/dependencies.json");
+  const hold = {
+    id:"test-lxml-hold", kind:"environment-release-hold", ecosystem:"pypi",
+    profile:"document-extraction", platforms:["windows"],
+    packages:[{name:"lxml", versions:["6.1.3"]}], affectedRelease:"6.2.0",
+    record:"packages/lxml/README.md#lxml-docx-namespace",
+    removal:"Lift after DOCX conversion passes.", upstream:"https://github.com/lxml/lxml",
+  };
+  registry.releaseHolds.push(hold);
+  const pkg = inventory.entries.find((entry) => entry.ecosystem === hold.ecosystem && entry.name === "lxml");
+  pkg.holdIds.push(hold.id);
+  await save(directory,"inventory/dependencies.json",inventory);
+  await save(directory,"registry.json",registry);
+  const lock = join(directory,"environments/document-extraction-pypi/requirements.lock");
+  const current = await readFile(lock,"utf8");
+  await writeFile(lock,current.replace(/^lxml==[^\n]+$/mu,"lxml==6.1.3"));
+  return {registry,hold,lock};
+}
 test("environment holds require their exact ecosystem and an installable pin in the named profile", () => fixture(async (directory) => {
-  const value = await json(directory,"registry.json");
-  const hold = value.releaseHolds.find((entry) => entry.kind === "environment-release-hold");
+  const {registry:value,hold} = await pythonHoldFixture(directory);
   hold.ecosystem = "npm";
   await save(directory,"registry.json",value);
   await assert.rejects(verifyCatalog(directory), /Unsupported environment hold ecosystem/);
@@ -80,14 +99,13 @@ test("environment holds require their exact ecosystem and an installable pin in 
   await assert.rejects(verifyCatalog(directory), /Environment hold lacks/);
 }));
 test("a historical observation cannot satisfy a Python hold when the current lock selects the affected release", () => fixture(async (directory) => {
-  const registry = await json(directory,"registry.json");
-  const hold = registry.releaseHolds.find((entry) => entry.id === "lxml-docx-namespace");
-  const file = join(directory,"environments",hold.profile + "-pypi","requirements.lock");
+  const {hold,lock:file} = await pythonHoldFixture(directory);
+  assert.equal((await verifyCatalog(directory)).ok,true);
   const original = await readFile(file,"utf8");
   const current = original.replace(/^lxml==[^\n]+$/mu,"lxml==" + hold.affectedRelease);
   assert.notEqual(current,original);
   await writeFile(file,current);
-  await assert.rejects(verifyCatalog(directory), /Environment hold lxml-docx-namespace requires its supported lxml pin/);
+  await assert.rejects(verifyCatalog(directory), /Environment hold test-lxml-hold requires its supported lxml pin/);
 }));
 test("rejects malformed external JSON and UTF8", () => fixture(async (directory) => {
   await writeFile(join(directory,"registry.json"),'{"format":');

@@ -3,8 +3,8 @@
   "repository": "https://github.com/iki/patches",
   "migration": "migration.json",
   "observation": {
-    "recordedDate": "2026-11-28",
-    "basis": "Reviewed 39 linked GitHub issues and pull requests on November 28, 2026, including prior comments, contributor branch heads and replacement changes. Package histories identify the published releases tested on Windows, the independent compatibility controls and outstanding acceptance checks.",
+    "recordedDate": "2026-12-03",
+    "basis": "Reviewed linked upstream issues, pull requests, comments and fork branches on December 3, 2026. Package histories record the tested releases, Windows regressions, active holds and remaining acceptance checks.",
     "sources": [
       {
         "repository": "https://github.com/donmccurdy/zstddec-wasm",
@@ -61,6 +61,14 @@
       {
         "repository": "https://github.com/iki/workers-sdk",
         "revision": "e7478dea71b0a0240aa6888099fec83d8b418198"
+      },
+      {
+        "repository": "https://github.com/iki/patches",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27"
+      },
+      {
+        "repository": "https://github.com/iki/workers-sdk",
+        "revision": "dac38ed81d9332b9cd219ebf6213369a80b18c1b"
       }
     ]
   },
@@ -89,7 +97,8 @@
         "patches/portless/0.15.12/bun-tls-contexts.patch",
         "patches/portless@0.15.12.patch",
         "packages/portless/tests/verify-package.mjs",
-        "packages/portless/tests/0.18.1/verify-native.mjs"
+        "packages/portless/tests/0.18.1/verify-native.mjs",
+        "packages/portless/tests/0.19.0/verify-native.mjs"
       ],
       "upstream": {
         "repository": "https://github.com/vercel-labs/portless",
@@ -107,10 +116,11 @@
       "regressions": [
         "packages/portless/tests/verify-package.mjs",
         "packages/portless/README.md",
-        "packages/portless/tests/0.18.1/verify-native.mjs"
+        "packages/portless/tests/0.18.1/verify-native.mjs",
+        "packages/portless/tests/0.19.0/verify-native.mjs"
       ],
       "removal": "An unpatched published Portless or Bun release passes verified certificates, registered names, refresh/retry, pooling/cleanup and loopback-only rejection.",
-      "limitations": "Two distinct package series are retained. The portable package verifier targets 0.16.0 and requires Bun 1.4.2 and OpenSSL. HTTP/1.1 only; unregistered TLS names and plain HTTP on the TLS port are unsupported. Bun HTTPS rejects loopbackOnly before allocation. The source-record Node run had 15 matching baseline CLI failures and frozen upstream installation had trust-downgrade blockers. No new full upstream or consumer acceptance is claimed. The 0.18.1 unpatched native regression passed on Bun 1.4.5 and failed hostname verification on Bun 1.4.2. No 0.18.1 package patch is registered. Upstream closed #470 and documented Bun 1.4.4 or newer in #626. That change follows the 0.18.1 release."
+      "limitations": "Two distinct package series are retained. The portable package verifier targets 0.16.0 and requires Bun 1.4.2 and OpenSSL. HTTP/1.1 only; unregistered TLS names and plain HTTP on the TLS port are unsupported. Bun HTTPS rejects loopbackOnly before allocation. The source-record Node run had 15 matching baseline CLI failures and frozen upstream installation had trust-downgrade blockers. No new full upstream or consumer acceptance is claimed. The 0.18.1 unpatched native regression passed on Bun 1.4.5 and failed hostname verification on Bun 1.4.2. No 0.18.1 package patch is registered. Upstream closed #470 and documented Bun 1.4.4 or newer in #626. That change follows the 0.18.1 release. The 0.19.0 release includes the issuer change. See package history for the two runtime controls."
     },
     {
       "id": "wrangler-verified-bun-fetch",
@@ -121,7 +131,8 @@
           "versions": [
             "4.158.0",
             "4.165.0",
-            "4.169.0"
+            "4.169.0",
+            "4.171.0"
           ]
         },
         {
@@ -137,7 +148,8 @@
           "versions": [
             "5.20261104.0-beta",
             "5.20261118.0-beta",
-            "5.20261127.0-beta"
+            "5.20261127.0-beta",
+            "5.20261201.0-beta"
           ]
         }
       ],
@@ -160,7 +172,9 @@
         "patches/wrangler/4.165.0/verified-bun-fetch.patch",
         "patches/wrangler@4.165.0.patch",
         "patches/wrangler/4.169.0/verified-bun-fetch.patch",
-        "patches/wrangler@4.169.0.patch"
+        "patches/wrangler@4.169.0.patch",
+        "patches/wrangler/4.171.0/verified-bun-fetch.patch",
+        "patches/wrangler@4.171.0.patch"
       ],
       "upstream": {
         "repository": "https://github.com/cloudflare/workers-sdk",
@@ -169,9 +183,9 @@
       },
       "fork": {
         "repository": "https://github.com/iki/workers-sdk",
-        "branch": "codex/bun-local-fetch-capability-4.169.0",
-        "base": "370ea36c3b25414b7ee521238db8cbd54e19e522",
-        "head": "e7478dea71b0a0240aa6888099fec83d8b418198"
+        "branch": "codex/bun-local-fetch-capability-4.171.0",
+        "base": "c7e9f2586e3f30cdcca9d575d9b18d5f7157577b",
+        "head": "dac38ed81d9332b9cd219ebf6213369a80b18c1b"
       },
       "record": "packages/workers-sdk/README.md#wrangler-verified-bun-fetch",
       "regressions": [
@@ -198,7 +212,8 @@
           "versions": [
             "4.158.0",
             "4.165.0",
-            "4.169.0"
+            "4.169.0",
+            "4.171.0"
           ]
         }
       ],
@@ -249,7 +264,8 @@
           "versions": [
             "4.158.0",
             "4.165.0",
-            "4.169.0"
+            "4.169.0",
+            "4.171.0"
           ]
         }
       ],
@@ -294,7 +310,8 @@
           "versions": [
             "1.0.0-beta.27",
             "1.0.0-rc.2",
-            "1.0.0-rc.6"
+            "1.0.0-rc.6",
+            "1.0.0-rc.7"
           ]
         },
         {
@@ -302,7 +319,8 @@
           "versions": [
             "0.30.2",
             "1.0.0-rc.2",
-            "1.0.0-rc.5"
+            "1.0.0-rc.5",
+            "1.0.0-rc.7"
           ]
         },
         {
@@ -310,7 +328,8 @@
           "versions": [
             "0.9.10",
             "1.0.0-rc.2",
-            "1.0.0-rc.5"
+            "1.0.0-rc.5",
+            "1.0.0-rc.8"
           ]
         }
       ],
@@ -344,7 +363,7 @@
         "packages/cf/adapters/1.0.0-rc.2/bun-prebuilt.test.mjs"
       ],
       "removal": "Pinned upstream supports validated object/function configs, modes, Windows file URLs/spaces and upward search under Bun. Retain the supported prebuilt interface independently if useful.",
-      "limitations": "The rc.2 adapter covers explicit object/function configs, one compiled Worker and assets in v1 Build Output. The retained beta.27 variant writes v0. Native module-hook loading remains declined and full application integration stays with the caller. The same v1 adapter passed with cf rc.6, directly selected companions rc.5 and the CLI-owned rc.4 reader. Package history records the tested combinations."
+      "limitations": "The rc.2 adapter covers explicit object/function configs, one compiled Worker and assets in v1 Build Output. The retained beta.27 variant writes v0. Native module-hook loading remains declined and full application integration stays with the caller. The same v1 adapter passed with cf rc.6, directly selected companions rc.5 and the CLI-owned rc.4 reader. Package history records the tested combinations. With cf rc.7 the web profile uses Config rc.7 and Build Output Utils rc.8. The CLI has its own Config rc.5 and output reader rc.6."
     },
     {
       "id": "tauri-native-lifetime",
@@ -355,7 +374,8 @@
           "versions": [
             "2.12.1",
             "2.12.4",
-            "2.12.6"
+            "2.12.6",
+            "2.13.0"
           ]
         }
       ],
@@ -372,7 +392,8 @@
         "packages/tauri/adapters/native-lifetime.mjs",
         "packages/tauri/adapters/bun-tauri.mjs",
         "packages/tauri/adapters/native-lifetime.test.mjs",
-        "packages/tauri/tests/2.12.6/native-callbacks.test.mjs"
+        "packages/tauri/tests/2.12.6/native-callbacks.test.mjs",
+        "packages/tauri/tests/2.13.0/native-callbacks.test.mjs"
       ],
       "upstream": {
         "repository": "https://github.com/tauri-apps/tauri",
@@ -388,7 +409,8 @@
       "record": "packages/tauri/README.md#tauri-native-lifetime",
       "regressions": [
         "packages/tauri/adapters/native-lifetime.test.mjs",
-        "packages/tauri/tests/2.12.6/native-callbacks.test.mjs"
+        "packages/tauri/tests/2.12.6/native-callbacks.test.mjs",
+        "packages/tauri/tests/2.13.0/native-callbacks.test.mjs"
       ],
       "removal": "Identify the resolving upstream change and verify deterministic success/rejection/cleanup and actual native CLI completion without the guard.",
       "limitations": "Historical unguarded CLI 2.12.1 failed 10/160 launches; unguarded 2.12.3 and 2.12.4 completed 160/160 without an identified resolving change. Retention is conservative. The portable regression covers 160 native launches, rejection and callback cleanup. Upstream requires current reproduction and personal human coordination before proposing a contribution. Unguarded CLI 2.12.6 completed 160 native commands and propagated a genuine rejection on both Bun 1.4.2 and 1.4.5. Packaged acceptance and the resolving change remain outstanding."
@@ -500,6 +522,16 @@
       ]
     },
     {
+      "selector": "wrangler@4.171.0",
+      "bundle": "patches/wrangler@4.171.0.patch",
+      "parts": [
+        {
+          "id": "wrangler-verified-bun-fetch",
+          "path": "patches/wrangler/4.171.0/verified-bun-fetch.patch"
+        }
+      ]
+    },
+    {
       "selector": "wrangler@4.169.0",
       "bundle": "patches/wrangler@4.169.0.patch",
       "parts": [
@@ -580,27 +612,6 @@
       "record": "packages/color-space/README.md#color-space-publication-provenance",
       "removal": "Select a release accepted by Aube under its default provenance policy and complete the web-native workspace solve and frozen install.",
       "upstream": "https://github.com/colorjs/color-space"
-    },
-    {
-      "id": "lxml-docx-namespace",
-      "kind": "environment-release-hold",
-      "ecosystem": "pypi",
-      "profile": "document-extraction",
-      "platforms": [
-        "windows"
-      ],
-      "packages": [
-        {
-          "name": "lxml",
-          "versions": [
-            "6.1.3"
-          ]
-        }
-      ],
-      "affectedRelease": "6.2.0",
-      "record": "packages/lxml/README.md#lxml-docx-namespace",
-      "removal": "Update the isolated Windows document extraction lock after a compatible published combination preserves OOXML namespaces and passes the generated DOCX, XLSX, PDF and PPTX conversions in a clean environment.",
-      "upstream": "https://github.com/lxml/lxml"
     }
   ],
   "history": [
@@ -654,7 +665,7 @@
     },
     {
       "record": "packages/lxml/HISTORY.md",
-      "summary": "Python XML namespace regression and Windows document-extraction compatibility hold."
+      "summary": "Retired Windows DOCX namespace hold, failing lxml 6.2.0 and verified 6.2.1 release."
     }
   ],
   "consumerSelection": {

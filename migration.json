@@ -1,10 +1,10 @@
 {
   "format": "patch-migration-v1",
   "repository": "https://github.com/iki/patches",
-  "recordedDate": "2026-11-28",
+  "recordedDate": "2026-12-03",
   "authorization": "The user authorized consumer-neutral catalog curation and exceptional replacement of this repository history only. Genuine upstream attribution and notices remain.",
   "sourceTransferSha256": "87cae8b4ce45a11f351073225442ba75bbf47c4d9bf879bb0203fa020c69b275",
-  "verification": "Updated catalog records are byte-bound to the signed November 28 source snapshot. The Wrangler 4.169.0 package diff was compared to the published signed contributor fork. Earlier artifacts retain their recorded immediate origins.",
+  "verification": "Updated catalog files are bound to their signed December 3 source snapshot. The Wrangler 4.171.0 part and bundle match the signed contributor fork. Earlier artifacts retain their immediate origins.",
   "normalization": "All maintained snapshot artifacts use UTF8 LF. Original and LF hashes refer to their exact declared immediate source snapshot. Full original transfer evidence and transformation mapping are retained privately outside this public catalog.",
   "maintainedPaths": [
     "skills/dependency-patches/SKILL.md",
@@ -13,17 +13,17 @@
   "artifacts": [
     {
       "path": "packages/bun/HISTORY.md",
-      "bytes": 4033,
-      "sha256": "271da62bca4c5d22fa64099627837ee8c0cf733dde7c578394229febe171c5b0",
-      "originalSha256": "271da62bca4c5d22fa64099627837ee8c0cf733dde7c578394229febe171c5b0",
-      "lfSha256": "271da62bca4c5d22fa64099627837ee8c0cf733dde7c578394229febe171c5b0",
+      "bytes": 4407,
+      "sha256": "28bf4c4f92621f0c9d890249097627aaf08c8056281db97f3565a587d496c55e",
+      "originalSha256": "28bf4c4f92621f0c9d890249097627aaf08c8056281db97f3565a587d496c55e",
+      "lfSha256": "28bf4c4f92621f0c9d890249097627aaf08c8056281db97f3565a587d496c55e",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/bun/HISTORY.md",
-        "gitBlob": "4570b8a1813ae2f57099cecbe62aa05c9c515dda"
+        "gitBlob": "bdb99457067d4563902b27965053a32dbb4d61f1"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -33,16 +33,16 @@
     {
       "path": "packages/bun/README.md",
       "bytes": 4709,
-      "sha256": "90fd3c0bdf39227f2c72f0820c945fc4cc886a0430e3d65c9aa7830a42dade71",
-      "originalSha256": "90fd3c0bdf39227f2c72f0820c945fc4cc886a0430e3d65c9aa7830a42dade71",
-      "lfSha256": "90fd3c0bdf39227f2c72f0820c945fc4cc886a0430e3d65c9aa7830a42dade71",
+      "sha256": "9a615f23a3660c60121116ca47b2660f1ab58244a9c08c543820020b43f805d4",
+      "originalSha256": "9a615f23a3660c60121116ca47b2660f1ab58244a9c08c543820020b43f805d4",
+      "lfSha256": "9a615f23a3660c60121116ca47b2660f1ab58244a9c08c543820020b43f805d4",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/bun/README.md",
-        "gitBlob": "0899c82cb6c147f430483681e0d64e561793bfd4"
+        "gitBlob": "ad7ff8247a794cd81255f208ad31b2d953c02674"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -51,17 +51,17 @@
     },
     {
       "path": "packages/bun/UPSTREAM.md",
-      "bytes": 3151,
-      "sha256": "365af367b18a8b30cca0aa00cb8f292217e513420bdac1ea57de7c8765f432ed",
-      "originalSha256": "365af367b18a8b30cca0aa00cb8f292217e513420bdac1ea57de7c8765f432ed",
-      "lfSha256": "365af367b18a8b30cca0aa00cb8f292217e513420bdac1ea57de7c8765f432ed",
+      "bytes": 3476,
+      "sha256": "8bc249dc835288bb31eb79ed4d0c980b42b686f68923572bcf34aa359d8b238b",
+      "originalSha256": "8bc249dc835288bb31eb79ed4d0c980b42b686f68923572bcf34aa359d8b238b",
+      "lfSha256": "8bc249dc835288bb31eb79ed4d0c980b42b686f68923572bcf34aa359d8b238b",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/bun/UPSTREAM.md",
-        "gitBlob": "ab80a9499d7ba2728ef7ac66fd7f9840b5c527f6"
+        "gitBlob": "c487ff6f4f0882af1bc04b405cdcf44c0b714b71"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -150,17 +150,17 @@
     },
     {
       "path": "packages/cf/HISTORY.md",
-      "bytes": 4307,
-      "sha256": "cbf11f06ced92c3114cd9db867afcc3fd12a3232cbf7afa546d07ccac4d9daf8",
-      "originalSha256": "cbf11f06ced92c3114cd9db867afcc3fd12a3232cbf7afa546d07ccac4d9daf8",
-      "lfSha256": "cbf11f06ced92c3114cd9db867afcc3fd12a3232cbf7afa546d07ccac4d9daf8",
+      "bytes": 4938,
+      "sha256": "a31e6a522b198f12e41d883ccf0cfc9bab80e9f694aecb840ac2e44beaabeaa6",
+      "originalSha256": "a31e6a522b198f12e41d883ccf0cfc9bab80e9f694aecb840ac2e44beaabeaa6",
+      "lfSha256": "a31e6a522b198f12e41d883ccf0cfc9bab80e9f694aecb840ac2e44beaabeaa6",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/cf/HISTORY.md",
-        "gitBlob": "8f8fc55b5e22f7a226c7409496f5c68f80688d97"
+        "gitBlob": "1eded76af55a29f4e2c645504d7c7f2498192801"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -169,17 +169,17 @@
     },
     {
       "path": "packages/cf/README.md",
-      "bytes": 3137,
-      "sha256": "4f9b029ce6483ee5a2e8dfe3ae5a2bdbcc56010ec6beccc4c5457299a39a79f3",
-      "originalSha256": "4f9b029ce6483ee5a2e8dfe3ae5a2bdbcc56010ec6beccc4c5457299a39a79f3",
-      "lfSha256": "4f9b029ce6483ee5a2e8dfe3ae5a2bdbcc56010ec6beccc4c5457299a39a79f3",
+      "bytes": 3150,
+      "sha256": "e2384b373ee3c6cb09a433097fd0a14f1a1aa192de0b71dc2e6d18557448f8b0",
+      "originalSha256": "e2384b373ee3c6cb09a433097fd0a14f1a1aa192de0b71dc2e6d18557448f8b0",
+      "lfSha256": "e2384b373ee3c6cb09a433097fd0a14f1a1aa192de0b71dc2e6d18557448f8b0",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/cf/README.md",
-        "gitBlob": "20f06f75e5cb7907e211edcddd5c9023ad230ee1"
+        "gitBlob": "ab8f772a124bf0f778aea929eda39bc52ab8607c"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -188,17 +188,17 @@
     },
     {
       "path": "packages/cf/UPSTREAM.md",
-      "bytes": 1865,
-      "sha256": "64e9ca49189d356636af22a33fb10278658cd5cdf1593fa885e7c1c67f45f334",
-      "originalSha256": "64e9ca49189d356636af22a33fb10278658cd5cdf1593fa885e7c1c67f45f334",
-      "lfSha256": "64e9ca49189d356636af22a33fb10278658cd5cdf1593fa885e7c1c67f45f334",
+      "bytes": 1864,
+      "sha256": "baa7cb13216144f649be677b3916bab33dbda537f83a7bea2a27ee5464dfdcde",
+      "originalSha256": "baa7cb13216144f649be677b3916bab33dbda537f83a7bea2a27ee5464dfdcde",
+      "lfSha256": "baa7cb13216144f649be677b3916bab33dbda537f83a7bea2a27ee5464dfdcde",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/cf/UPSTREAM.md",
-        "gitBlob": "00288f6a0bad3e3efa061dcdb999063f918da7de"
+        "gitBlob": "287da97e14972c7c6a541751ca652e8ca3ead9a0"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -227,17 +227,17 @@
     },
     {
       "path": "packages/jsquash-avif/HISTORY.md",
-      "bytes": 2940,
-      "sha256": "a75a1b52295fced3adcc64525bd895aceda8e727492a6f002ad2a4d3b1492dd6",
-      "originalSha256": "a75a1b52295fced3adcc64525bd895aceda8e727492a6f002ad2a4d3b1492dd6",
-      "lfSha256": "a75a1b52295fced3adcc64525bd895aceda8e727492a6f002ad2a4d3b1492dd6",
+      "bytes": 3420,
+      "sha256": "18a9bea53650e83f9a5c09d51a22a4d101f0410e5a0abd6637233eae1a496a2f",
+      "originalSha256": "18a9bea53650e83f9a5c09d51a22a4d101f0410e5a0abd6637233eae1a496a2f",
+      "lfSha256": "18a9bea53650e83f9a5c09d51a22a4d101f0410e5a0abd6637233eae1a496a2f",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/jsquash-avif/HISTORY.md",
-        "gitBlob": "7fb2a0586438785b55c3442764a31f7a1f17d2a7"
+        "gitBlob": "c4b461df92d227de236b3e806f1c54d562637e0b"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -266,17 +266,17 @@
     },
     {
       "path": "packages/jsquash-avif/README.md",
-      "bytes": 2522,
-      "sha256": "cacd538ac1000201f612b3f6881eab7a76e60db3ff5c37133d79f8287281386b",
-      "originalSha256": "cacd538ac1000201f612b3f6881eab7a76e60db3ff5c37133d79f8287281386b",
-      "lfSha256": "cacd538ac1000201f612b3f6881eab7a76e60db3ff5c37133d79f8287281386b",
+      "bytes": 2521,
+      "sha256": "cc823e87bb9bc97a01d5a8f8769c573f5ee47f7dac6a98eca9a2a94510e36e74",
+      "originalSha256": "cc823e87bb9bc97a01d5a8f8769c573f5ee47f7dac6a98eca9a2a94510e36e74",
+      "lfSha256": "cc823e87bb9bc97a01d5a8f8769c573f5ee47f7dac6a98eca9a2a94510e36e74",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/jsquash-avif/README.md",
-        "gitBlob": "19727effc01130d8faff1a0eae28fdabdcec7611"
+        "gitBlob": "5bd41534670dc4106b4646b05503bcfe745ed472"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -323,17 +323,17 @@
     },
     {
       "path": "packages/jsquash-avif/UPSTREAM.md",
-      "bytes": 912,
-      "sha256": "9315fe65882bb3f822c6a8dba2054ad54f9ead6094bbc98d8b63edef1e03f212",
-      "originalSha256": "9315fe65882bb3f822c6a8dba2054ad54f9ead6094bbc98d8b63edef1e03f212",
-      "lfSha256": "9315fe65882bb3f822c6a8dba2054ad54f9ead6094bbc98d8b63edef1e03f212",
+      "bytes": 911,
+      "sha256": "9873a9fbd00d7da70f370defa6226882e9be003a1b8849baa897a9cc3e0f5cc9",
+      "originalSha256": "9873a9fbd00d7da70f370defa6226882e9be003a1b8849baa897a9cc3e0f5cc9",
+      "lfSha256": "9873a9fbd00d7da70f370defa6226882e9be003a1b8849baa897a9cc3e0f5cc9",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/jsquash-avif/UPSTREAM.md",
-        "gitBlob": "f3995e73f95bedd31daf09cd9330bdd0b676b9e9"
+        "gitBlob": "9a9aa4975af23e8312be2cec869217c7ccfa7295"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -342,17 +342,17 @@
     },
     {
       "path": "packages/oxlint/HISTORY.md",
-      "bytes": 2591,
-      "sha256": "3ac4dea97bf22cfc6ff399bbda0b6755873f292b8a4574e15f3512fba7a86062",
-      "originalSha256": "3ac4dea97bf22cfc6ff399bbda0b6755873f292b8a4574e15f3512fba7a86062",
-      "lfSha256": "3ac4dea97bf22cfc6ff399bbda0b6755873f292b8a4574e15f3512fba7a86062",
+      "bytes": 3246,
+      "sha256": "43aff0b2dbf8fea82258141b0b680e330a405c1f336b1ab06039b6b878e79f56",
+      "originalSha256": "43aff0b2dbf8fea82258141b0b680e330a405c1f336b1ab06039b6b878e79f56",
+      "lfSha256": "43aff0b2dbf8fea82258141b0b680e330a405c1f336b1ab06039b6b878e79f56",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/oxlint/HISTORY.md",
-        "gitBlob": "2d63f8e0bf6b86394fae05b94e19601c1385a1b5"
+        "gitBlob": "36d111a21e109bc00a8f20c349ada0a48c038c90"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -362,16 +362,16 @@
     {
       "path": "packages/oxlint/README.md",
       "bytes": 1394,
-      "sha256": "aaccf81b26401f248610825dcd4c87ba334d0f49a802907c1713a2d2ba53a56a",
-      "originalSha256": "aaccf81b26401f248610825dcd4c87ba334d0f49a802907c1713a2d2ba53a56a",
-      "lfSha256": "aaccf81b26401f248610825dcd4c87ba334d0f49a802907c1713a2d2ba53a56a",
+      "sha256": "1202ef7a4f05b74240c00489ac6689a5e0d2ada7b4ef35054a464d3b83a65d6f",
+      "originalSha256": "1202ef7a4f05b74240c00489ac6689a5e0d2ada7b4ef35054a464d3b83a65d6f",
+      "lfSha256": "1202ef7a4f05b74240c00489ac6689a5e0d2ada7b4ef35054a464d3b83a65d6f",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/oxlint/README.md",
-        "gitBlob": "b83e15ffaf1c083482c96bd42d50c967c72a7268"
+        "gitBlob": "e4242ecb690bbbbe6bf41a5e6a2d975ffd146c4e"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -380,17 +380,17 @@
     },
     {
       "path": "packages/oxlint/UPSTREAM.md",
-      "bytes": 751,
-      "sha256": "53f5ff4c6c704350de7289bfde4ea93dc2de26de59b83b94f9a091edba6d6d40",
-      "originalSha256": "53f5ff4c6c704350de7289bfde4ea93dc2de26de59b83b94f9a091edba6d6d40",
-      "lfSha256": "53f5ff4c6c704350de7289bfde4ea93dc2de26de59b83b94f9a091edba6d6d40",
+      "bytes": 1038,
+      "sha256": "28dd86f747aae4c6b8aa475e6213fa945f42407418467916e049c38576ae1721",
+      "originalSha256": "28dd86f747aae4c6b8aa475e6213fa945f42407418467916e049c38576ae1721",
+      "lfSha256": "28dd86f747aae4c6b8aa475e6213fa945f42407418467916e049c38576ae1721",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/oxlint/UPSTREAM.md",
-        "gitBlob": "2001915d470555eeb3c537482dbd0481d56fc4ed"
+        "gitBlob": "626ec3b83d23d906267af44ec57976eda95865f3"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -399,17 +399,17 @@
     },
     {
       "path": "packages/portless/HISTORY.md",
-      "bytes": 5182,
-      "sha256": "d9ee95f0cd5219e0f37b6ce405d8026b242610ec105a14beaa17e711c252b133",
-      "originalSha256": "d9ee95f0cd5219e0f37b6ce405d8026b242610ec105a14beaa17e711c252b133",
-      "lfSha256": "d9ee95f0cd5219e0f37b6ce405d8026b242610ec105a14beaa17e711c252b133",
+      "bytes": 6905,
+      "sha256": "27568258911519bbd10dba4c50c80da2aeb21249671726914d745cb15c410368",
+      "originalSha256": "27568258911519bbd10dba4c50c80da2aeb21249671726914d745cb15c410368",
+      "lfSha256": "27568258911519bbd10dba4c50c80da2aeb21249671726914d745cb15c410368",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/portless/HISTORY.md",
-        "gitBlob": "af55a9b30dc1c366b0c951d4dd2b6ae5531685ec"
+        "gitBlob": "f8f7916037f90dd9cea7fe0cdcefe8af6443e48c"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -418,17 +418,17 @@
     },
     {
       "path": "packages/portless/README.md",
-      "bytes": 3776,
-      "sha256": "ae9953c794da3e0789d9f66194c50a259aa3518a9349249664791abf451fd80f",
-      "originalSha256": "ae9953c794da3e0789d9f66194c50a259aa3518a9349249664791abf451fd80f",
-      "lfSha256": "ae9953c794da3e0789d9f66194c50a259aa3518a9349249664791abf451fd80f",
+      "bytes": 4893,
+      "sha256": "4ca766546d3c401667b71b85a369d56876ffbe5beff5abc520d679725a586a5d",
+      "originalSha256": "4ca766546d3c401667b71b85a369d56876ffbe5beff5abc520d679725a586a5d",
+      "lfSha256": "4ca766546d3c401667b71b85a369d56876ffbe5beff5abc520d679725a586a5d",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/portless/README.md",
-        "gitBlob": "e0b4e262440e44002c6d48f934fbe5c9d4831f89"
+        "gitBlob": "dea897a01ec3be85240066f39cb5884a79e96411"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -475,17 +475,17 @@
     },
     {
       "path": "packages/portless/UPSTREAM.md",
-      "bytes": 2722,
-      "sha256": "00e6c6d0133e589a5aab4871909c4bae2976ba16a987feeae66eae315860c6df",
-      "originalSha256": "00e6c6d0133e589a5aab4871909c4bae2976ba16a987feeae66eae315860c6df",
-      "lfSha256": "00e6c6d0133e589a5aab4871909c4bae2976ba16a987feeae66eae315860c6df",
+      "bytes": 2864,
+      "sha256": "0896fabc797f2fa198df5cadd13db3d618c5bc96a2bca439eb6c8ab07b53f10c",
+      "originalSha256": "0896fabc797f2fa198df5cadd13db3d618c5bc96a2bca439eb6c8ab07b53f10c",
+      "lfSha256": "0896fabc797f2fa198df5cadd13db3d618c5bc96a2bca439eb6c8ab07b53f10c",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/portless/UPSTREAM.md",
-        "gitBlob": "abe1beaf480bd55e4c4c1052c7eb5e27b1c4fb88"
+        "gitBlob": "910a914a6977a82bd802edb04de0d3aaff1f260c"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -610,17 +610,17 @@
     },
     {
       "path": "packages/tauri/HISTORY.md",
-      "bytes": 3933,
-      "sha256": "aefa74dbaee151036725119ac8caf25b477291e435298ed21202749467b37982",
-      "originalSha256": "aefa74dbaee151036725119ac8caf25b477291e435298ed21202749467b37982",
-      "lfSha256": "aefa74dbaee151036725119ac8caf25b477291e435298ed21202749467b37982",
+      "bytes": 4512,
+      "sha256": "37d148a57d1447b9348a082f3f0d07f2f131bee650821c1beaa949f82bfc9319",
+      "originalSha256": "37d148a57d1447b9348a082f3f0d07f2f131bee650821c1beaa949f82bfc9319",
+      "lfSha256": "37d148a57d1447b9348a082f3f0d07f2f131bee650821c1beaa949f82bfc9319",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/tauri/HISTORY.md",
-        "gitBlob": "febc3ed3f8a02770b949087ec20d81d37e5390dc"
+        "gitBlob": "40f577c4035fa3bdcfc85e913ceeb472cfab6c48"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -629,17 +629,17 @@
     },
     {
       "path": "packages/tauri/README.md",
-      "bytes": 2405,
-      "sha256": "1b67d04ef1f0077d5b94efe290ec3b32de84150130611f07ebf7f5628202ca5e",
-      "originalSha256": "1b67d04ef1f0077d5b94efe290ec3b32de84150130611f07ebf7f5628202ca5e",
-      "lfSha256": "1b67d04ef1f0077d5b94efe290ec3b32de84150130611f07ebf7f5628202ca5e",
+      "bytes": 2447,
+      "sha256": "adfb0d7c1d58596b866b85f14819313f8e5308d91688d32f8913ffebba9659fa",
+      "originalSha256": "adfb0d7c1d58596b866b85f14819313f8e5308d91688d32f8913ffebba9659fa",
+      "lfSha256": "adfb0d7c1d58596b866b85f14819313f8e5308d91688d32f8913ffebba9659fa",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/tauri/README.md",
-        "gitBlob": "4e91b86b7e0bcdd51c44911e18434e56fea6054f"
+        "gitBlob": "de488315c76f453e8808c8ef482da9d7bad131ce"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -648,17 +648,17 @@
     },
     {
       "path": "packages/tauri/UPSTREAM.md",
-      "bytes": 1384,
-      "sha256": "31599bbea36d1dca9d75da1ba24314162bc4211461a0d15c4050c225f7dea512",
-      "originalSha256": "31599bbea36d1dca9d75da1ba24314162bc4211461a0d15c4050c225f7dea512",
-      "lfSha256": "31599bbea36d1dca9d75da1ba24314162bc4211461a0d15c4050c225f7dea512",
+      "bytes": 1383,
+      "sha256": "8a8793263199481fe19cb2c014d74818a87071626cd774b73b6c8b0793e0099a",
+      "originalSha256": "8a8793263199481fe19cb2c014d74818a87071626cd774b73b6c8b0793e0099a",
+      "lfSha256": "8a8793263199481fe19cb2c014d74818a87071626cd774b73b6c8b0793e0099a",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/tauri/UPSTREAM.md",
-        "gitBlob": "edada636ac9311fe78802f84bda924c9f05c7fb1"
+        "gitBlob": "5740abfcbaf5a06169777442f9a9985d17725232"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -667,17 +667,17 @@
     },
     {
       "path": "packages/tinypool/HISTORY.md",
-      "bytes": 2159,
-      "sha256": "3533f9b5be6497fda8da232747169409e2b3ef090352496755bf61087f695f0a",
-      "originalSha256": "3533f9b5be6497fda8da232747169409e2b3ef090352496755bf61087f695f0a",
-      "lfSha256": "3533f9b5be6497fda8da232747169409e2b3ef090352496755bf61087f695f0a",
+      "bytes": 2605,
+      "sha256": "6e1fe6f5447329a846efedc1ed25e3f24144ca40a80203e6ed1b2a038215f5db",
+      "originalSha256": "6e1fe6f5447329a846efedc1ed25e3f24144ca40a80203e6ed1b2a038215f5db",
+      "lfSha256": "6e1fe6f5447329a846efedc1ed25e3f24144ca40a80203e6ed1b2a038215f5db",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/tinypool/HISTORY.md",
-        "gitBlob": "b051a5ba3efd9d53193278f9807ea67e703089da"
+        "gitBlob": "291c8ed001bce3106e71352e07536f04e9bd08b7"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -686,17 +686,17 @@
     },
     {
       "path": "packages/tinypool/README.md",
-      "bytes": 2626,
-      "sha256": "5863250fcdea82157364df74ad9dd52d19eb9479c9266618e3eed26a4f841f3f",
-      "originalSha256": "5863250fcdea82157364df74ad9dd52d19eb9479c9266618e3eed26a4f841f3f",
-      "lfSha256": "5863250fcdea82157364df74ad9dd52d19eb9479c9266618e3eed26a4f841f3f",
+      "bytes": 2625,
+      "sha256": "10eb00f4cbe038950e090ba9f078e935f5c6f978be0678187ca171ceee8050eb",
+      "originalSha256": "10eb00f4cbe038950e090ba9f078e935f5c6f978be0678187ca171ceee8050eb",
+      "lfSha256": "10eb00f4cbe038950e090ba9f078e935f5c6f978be0678187ca171ceee8050eb",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/tinypool/README.md",
-        "gitBlob": "bfc30513e1b386db182a865038bdcff0fec6acd6"
+        "gitBlob": "58aa39e162fc22dfc795a2196ae34a81111d359b"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -724,17 +724,17 @@
     },
     {
       "path": "packages/tinypool/UPSTREAM.md",
-      "bytes": 1106,
-      "sha256": "875e0b56f2b2626edfaa0299df4cc1b8d5b4397af3bd29917a53570adfbdbba6",
-      "originalSha256": "875e0b56f2b2626edfaa0299df4cc1b8d5b4397af3bd29917a53570adfbdbba6",
-      "lfSha256": "875e0b56f2b2626edfaa0299df4cc1b8d5b4397af3bd29917a53570adfbdbba6",
+      "bytes": 1105,
+      "sha256": "9989e4cddabf6824abfddc6a548a1a592dd9ce01dcb9731f59386f858052a8d6",
+      "originalSha256": "9989e4cddabf6824abfddc6a548a1a592dd9ce01dcb9731f59386f858052a8d6",
+      "lfSha256": "9989e4cddabf6824abfddc6a548a1a592dd9ce01dcb9731f59386f858052a8d6",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/tinypool/UPSTREAM.md",
-        "gitBlob": "20a0589cf24355e2865282b15df01d764938a396"
+        "gitBlob": "c99f557cc31b5d5e9bc2628188bd078dd418ad91"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -883,17 +883,17 @@
     },
     {
       "path": "packages/workers-sdk/HISTORY.md",
-      "bytes": 7133,
-      "sha256": "e5de70e3aebc5a616b40bf78d06f3e3f8f1748423ce874d48278c9108d6e9c05",
-      "originalSha256": "e5de70e3aebc5a616b40bf78d06f3e3f8f1748423ce874d48278c9108d6e9c05",
-      "lfSha256": "e5de70e3aebc5a616b40bf78d06f3e3f8f1748423ce874d48278c9108d6e9c05",
+      "bytes": 9209,
+      "sha256": "4b6853420e4812649b7be9a657aba6751dfb1a46a6daa966fc7e582ab1565b30",
+      "originalSha256": "4b6853420e4812649b7be9a657aba6751dfb1a46a6daa966fc7e582ab1565b30",
+      "lfSha256": "4b6853420e4812649b7be9a657aba6751dfb1a46a6daa966fc7e582ab1565b30",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/workers-sdk/HISTORY.md",
-        "gitBlob": "2f32db18296632eca483a11e41d8f515555d9ab0"
+        "gitBlob": "40af528daa9c2e4680a7463b4235670d5ca73dd8"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -902,17 +902,17 @@
     },
     {
       "path": "packages/workers-sdk/README.md",
-      "bytes": 4376,
-      "sha256": "9c3e749d53ab31d6ea8dafb04728b9a79574411b06f1ca6ddbc4f930b4d28982",
-      "originalSha256": "9c3e749d53ab31d6ea8dafb04728b9a79574411b06f1ca6ddbc4f930b4d28982",
-      "lfSha256": "9c3e749d53ab31d6ea8dafb04728b9a79574411b06f1ca6ddbc4f930b4d28982",
+      "bytes": 4837,
+      "sha256": "ecb008af297efc918e0fb5108d20b7ba742b4f0c968c8828bad6d409ee6ab290",
+      "originalSha256": "ecb008af297efc918e0fb5108d20b7ba742b4f0c968c8828bad6d409ee6ab290",
+      "lfSha256": "ecb008af297efc918e0fb5108d20b7ba742b4f0c968c8828bad6d409ee6ab290",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/workers-sdk/README.md",
-        "gitBlob": "bdb5533ec5d02212ff9d00ad4300aa5214f495fe"
+        "gitBlob": "612402865d3732d5a71ac9522635fb5e89d8b321"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -921,17 +921,17 @@
     },
     {
       "path": "packages/workers-sdk/UPSTREAM.md",
-      "bytes": 3813,
-      "sha256": "d3b99e9f80db6cc820e19daae4c88d527a0865c2dc444db64bece06577cbb2af",
-      "originalSha256": "d3b99e9f80db6cc820e19daae4c88d527a0865c2dc444db64bece06577cbb2af",
-      "lfSha256": "d3b99e9f80db6cc820e19daae4c88d527a0865c2dc444db64bece06577cbb2af",
+      "bytes": 4181,
+      "sha256": "91c55e818af04102a43653ec15985bd1633954fb04e67c88f64383763d863587",
+      "originalSha256": "91c55e818af04102a43653ec15985bd1633954fb04e67c88f64383763d863587",
+      "lfSha256": "91c55e818af04102a43653ec15985bd1633954fb04e67c88f64383763d863587",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/workers-sdk/UPSTREAM.md",
-        "gitBlob": "49677abe4f350ca432913db15e892824f7cbbd18"
+        "gitBlob": "3ad3af0b2928da3932beb9bc252c6088ad11e1be"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -1409,17 +1409,17 @@
     },
     {
       "path": "packages/color-space/HISTORY.md",
-      "bytes": 1011,
-      "sha256": "7a89f08553e93778144483bef5ec053a5c0e867425fcafe67402fd0281cef4f1",
-      "originalSha256": "7a89f08553e93778144483bef5ec053a5c0e867425fcafe67402fd0281cef4f1",
-      "lfSha256": "7a89f08553e93778144483bef5ec053a5c0e867425fcafe67402fd0281cef4f1",
+      "bytes": 1325,
+      "sha256": "8dbf87451af3dc05ab56d4039a3feb813e628c52f7e017b3e8ccbb8e611027b2",
+      "originalSha256": "8dbf87451af3dc05ab56d4039a3feb813e628c52f7e017b3e8ccbb8e611027b2",
+      "lfSha256": "8dbf87451af3dc05ab56d4039a3feb813e628c52f7e017b3e8ccbb8e611027b2",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/color-space/HISTORY.md",
-        "gitBlob": "de9eea944ef6042dec5878c37e4f1a6ac15e1b35"
+        "gitBlob": "179a831053d860d396c7ed1755fda32d967a1ec3"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -1428,17 +1428,17 @@
     },
     {
       "path": "packages/color-space/README.md",
-      "bytes": 366,
-      "sha256": "44c7a508c51f152306594c13eaeff1e2c4ad8ac5d41c3c95a3bef622588f7e11",
-      "originalSha256": "44c7a508c51f152306594c13eaeff1e2c4ad8ac5d41c3c95a3bef622588f7e11",
-      "lfSha256": "44c7a508c51f152306594c13eaeff1e2c4ad8ac5d41c3c95a3bef622588f7e11",
+      "bytes": 374,
+      "sha256": "840123ab7520e093f780bb54d8199ceea1a53a28737f2507b5507776d2783a9d",
+      "originalSha256": "840123ab7520e093f780bb54d8199ceea1a53a28737f2507b5507776d2783a9d",
+      "lfSha256": "840123ab7520e093f780bb54d8199ceea1a53a28737f2507b5507776d2783a9d",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/color-space/README.md",
-        "gitBlob": "713dd1277cec30d0241903df77ff9972e2912c27"
+        "gitBlob": "6b8eb6eb60ef37a0c48a7f43e8f3ecf17e4d72d3"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -1447,17 +1447,17 @@
     },
     {
       "path": "packages/lxml/HISTORY.md",
-      "bytes": 2401,
-      "sha256": "695fd54462aca345a017a5bac15f75db147ba93dbaf933305051468fb899ada8",
-      "originalSha256": "695fd54462aca345a017a5bac15f75db147ba93dbaf933305051468fb899ada8",
-      "lfSha256": "695fd54462aca345a017a5bac15f75db147ba93dbaf933305051468fb899ada8",
+      "bytes": 3958,
+      "sha256": "5626f3bd9f801aefaa1f63e9c82de39c061ce68f80f66237fa6c182ac68b69ae",
+      "originalSha256": "5626f3bd9f801aefaa1f63e9c82de39c061ce68f80f66237fa6c182ac68b69ae",
+      "lfSha256": "5626f3bd9f801aefaa1f63e9c82de39c061ce68f80f66237fa6c182ac68b69ae",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/lxml/HISTORY.md",
-        "gitBlob": "4ebd51432257621e683473ebf80538ab72b106dc"
+        "gitBlob": "89b462fd508fff660933295c7ae3ed2f707f5f93"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -1466,17 +1466,17 @@
     },
     {
       "path": "packages/lxml/README.md",
-      "bytes": 1896,
-      "sha256": "28e077d0013d46e1d0e11780c1800d9e5b77d4412af5b61a4fcc1f0703d8effc",
-      "originalSha256": "28e077d0013d46e1d0e11780c1800d9e5b77d4412af5b61a4fcc1f0703d8effc",
-      "lfSha256": "28e077d0013d46e1d0e11780c1800d9e5b77d4412af5b61a4fcc1f0703d8effc",
+      "bytes": 1269,
+      "sha256": "224e03d13f98793d885580927cb2b20e31ad62e3188999a06da088dfa903e299",
+      "originalSha256": "224e03d13f98793d885580927cb2b20e31ad62e3188999a06da088dfa903e299",
+      "lfSha256": "224e03d13f98793d885580927cb2b20e31ad62e3188999a06da088dfa903e299",
       "gitMode": "100644",
       "lineEndings": "lf",
       "origin": {
         "repository": "https://github.com/iki/patches",
-        "revision": "c4b1717b0be0a7d1b6ce215285cabcea998f4432",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
         "path": "packages/lxml/README.md",
-        "gitBlob": "806031d8a3918a4646104810e88868787b9a36a9"
+        "gitBlob": "5bed0343aa14915aae0c077dbeacc03995843113"
       },
       "notices": [
         "licenses/catalog-NOTICE.md"
@@ -1516,6 +1516,84 @@
         "revision": "e7478dea71b0a0240aa6888099fec83d8b418198",
         "path": "downstream/wrangler-4.169.0.patch",
         "gitBlob": "7ec9369f5797e1cffa9dc4a2212c061ef8d7f0bb"
+      },
+      "notices": [
+        "licenses/workers-sdk/LICENSE-MIT",
+        "licenses/workers-sdk/LICENSE-APACHE"
+      ],
+      "licenseStatus": "retained-notices"
+    },
+    {
+      "path": "packages/portless/tests/0.19.0/verify-native.mjs",
+      "bytes": 5957,
+      "sha256": "8a5d7627ce355773434a61c1aabfcfc4fbfbef513ad143a0e0edfe37caac0550",
+      "originalSha256": "8a5d7627ce355773434a61c1aabfcfc4fbfbef513ad143a0e0edfe37caac0550",
+      "lfSha256": "8a5d7627ce355773434a61c1aabfcfc4fbfbef513ad143a0e0edfe37caac0550",
+      "gitMode": "100644",
+      "lineEndings": "lf",
+      "origin": {
+        "repository": "https://github.com/iki/patches",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
+        "path": "packages/portless/tests/0.19.0/verify-native.mjs",
+        "gitBlob": "a1f279d376773a562d52d4ff91c597bdf62958fa"
+      },
+      "notices": [
+        "licenses/portless/LICENSE"
+      ],
+      "licenseStatus": "retained-notices"
+    },
+    {
+      "path": "packages/tauri/tests/2.13.0/native-callbacks.test.mjs",
+      "bytes": 1899,
+      "sha256": "f366a466b55fc2460a36f51cae8119c6d12fbeb17f5f0b65da95609b423716ca",
+      "originalSha256": "f366a466b55fc2460a36f51cae8119c6d12fbeb17f5f0b65da95609b423716ca",
+      "lfSha256": "f366a466b55fc2460a36f51cae8119c6d12fbeb17f5f0b65da95609b423716ca",
+      "gitMode": "100644",
+      "lineEndings": "lf",
+      "origin": {
+        "repository": "https://github.com/iki/patches",
+        "revision": "c1d9863e47c49895080462d5e839b0ee84b85a27",
+        "path": "packages/tauri/tests/2.13.0/native-callbacks.test.mjs",
+        "gitBlob": "852a5d5424374d51db715f6ab147621e95636f97"
+      },
+      "notices": [
+        "licenses/tauri/LICENSE-MIT"
+      ],
+      "licenseStatus": "retained-notices"
+    },
+    {
+      "path": "patches/wrangler/4.171.0/verified-bun-fetch.patch",
+      "bytes": 2252,
+      "sha256": "3bdb644a30cca62b0dc6648f8ce3a1a5e2c63dfa0407ce9cfa68f89421a0e4bf",
+      "originalSha256": "3bdb644a30cca62b0dc6648f8ce3a1a5e2c63dfa0407ce9cfa68f89421a0e4bf",
+      "lfSha256": "3bdb644a30cca62b0dc6648f8ce3a1a5e2c63dfa0407ce9cfa68f89421a0e4bf",
+      "gitMode": "100644",
+      "lineEndings": "lf",
+      "origin": {
+        "repository": "https://github.com/iki/workers-sdk",
+        "revision": "dac38ed81d9332b9cd219ebf6213369a80b18c1b",
+        "path": "downstream/wrangler-4.171.0.patch",
+        "gitBlob": "f4d58c3367df7f7f42265346d0139d399197bc1f"
+      },
+      "notices": [
+        "licenses/workers-sdk/LICENSE-MIT",
+        "licenses/workers-sdk/LICENSE-APACHE"
+      ],
+      "licenseStatus": "retained-notices"
+    },
+    {
+      "path": "patches/wrangler@4.171.0.patch",
+      "bytes": 2252,
+      "sha256": "3bdb644a30cca62b0dc6648f8ce3a1a5e2c63dfa0407ce9cfa68f89421a0e4bf",
+      "originalSha256": "3bdb644a30cca62b0dc6648f8ce3a1a5e2c63dfa0407ce9cfa68f89421a0e4bf",
+      "lfSha256": "3bdb644a30cca62b0dc6648f8ce3a1a5e2c63dfa0407ce9cfa68f89421a0e4bf",
+      "gitMode": "100644",
+      "lineEndings": "lf",
+      "origin": {
+        "repository": "https://github.com/iki/workers-sdk",
+        "revision": "dac38ed81d9332b9cd219ebf6213369a80b18c1b",
+        "path": "downstream/wrangler-4.171.0.patch",
+        "gitBlob": "f4d58c3367df7f7f42265346d0139d399197bc1f"
       },
       "notices": [
         "licenses/workers-sdk/LICENSE-MIT",
