@@ -19,3 +19,7 @@ The refreshed Windows x64 profiles ran CLI 2.12.6 on both Bun 1.4.5 and 1.4.2. O
 ## 2026-11-28
 
 Published CLI 2.12.6 again completed 160 guarded version launches and 160 unguarded completions on each of Bun 1.4.5 and Bun 1.4.2 in the refreshed Windows x64 profiles. Both observed the genuine write rejection, and the guarded fixture also preserved the invalid-option error and released the delayed callback handle. Packaged application acceptance and the upstream change resolving the original intermittent failure remain open. [Unguarded fixture](tests/2.12.6/native-callbacks.test.mjs) · [Guarded fixture](adapters/native-lifetime.test.mjs)
+
+## 2026-12-03
+
+The Windows x64 profile selected CLI 2.13.0. Both Bun 1.4.5 and Bun 1.4.2 completed 160 unguarded callback launches, delivered the genuine write rejection, and wrote the expected completion file. The guarded fixture passed 160 CLI launches plus callback success, rejection and handle cleanup on each runtime. The adapter remains available pending identification of the original upstream repair and packaged application acceptance. [Published CLI](https://registry.npmjs.org/@tauri-apps%2fcli/2.13.0) · [2.13.0 regression](tests/2.13.0/native-callbacks.test.mjs)

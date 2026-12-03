@@ -17,3 +17,7 @@ The refreshed Windows x64 web profile ran the v1 adapter on Bun 1.4.5. Both the 
 ## 2026-11-28
 
 The 1.0.0-rc.6 CLI resolves Config and Build Output Utils at 1.0.0-rc.4. The web profile selects 1.0.0-rc.5 of both directly. On Windows x64 and Bun 1.4.5, both native config loaders rejected object and function configs at explicit paths containing spaces. With the existing v1 helper, both config forms produced validated output readable by the CLI's own rc.4 reader. Invalid configuration left no output, an existing directory was preserved and a missing bundle could be corrected and retried. The helper and test from the rc.2 fork need no code changes for this package group. [CLI metadata](https://registry.npmjs.org/cf/1.0.0-rc.6) · [V1 regression](adapters/1.0.0-rc.2/bun-prebuilt.test.mjs)
+
+## 2026-12-03
+
+With cf 1.0.0-rc.7 and Bun 1.4.5 on Windows x64, the existing v1 helper produced output from both object and function configs. The direct Config rc.7 and Build Output Utils rc.8 wrote output that the CLI’s own rc.6 reader accepted. Invalid input, retry after a missing bundle and preservation of existing output passed. Direct Config rc.7 and the CLI’s rc.5 loader both continued to reject native loading. The mobile v0 fixture passed independently with beta.27 on Bun 1.4.2. [Release](https://github.com/cloudflare/cf/releases/tag/cf%401.0.0-rc.7) · [V1 regression](adapters/1.0.0-rc.2/bun-prebuilt.test.mjs)

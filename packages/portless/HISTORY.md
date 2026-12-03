@@ -29,3 +29,17 @@ The refreshed web profile now selects unpatched Portless 0.18.1 with Bun 1.4.5. 
 Portless 0.18.1 remained the latest npm release. On Windows x64, its unpatched proxy again passed the release-signer test with Bun 1.4.5, including newly registered names, recovery after certificate-selection failure and pooled connection cleanup. Running the same package and signer with Bun 1.4.2 failed the first nested hostname check with `ERR_TLS_CERT_ALTNAME_INVALID`. In the historical 0.15.12 profile on Bun 1.4.2, the pristine proxy lacked `refreshTlsContexts`. Its existing patch restored coalescing, preservation of earlier contexts and retry. [Published package](https://registry.npmjs.org/portless/0.18.1) · [Portable native TLS check](tests/0.18.1/verify-native.mjs)
 
 Upstream closed issue #469 as completed and closed PR #470 unmerged. PR #626, authored by lahfir and co-authored by mliemm, changed certificate issuance and documented a minimum of Bun 1.4.4. The 0.18.1 release at `6c8b988f98abfc60095d08041ffef789ef89cc83` predates that merge. The 0.15.12 and 0.16.0 bundles still cover their Bun 1.4.2 pairings. [Maintainer’s disposition](https://github.com/vercel-labs/portless/pull/470#issuecomment-7230713835) · [Issuer change](https://github.com/vercel-labs/portless/pull/626)
+
+## 2026-12-03
+
+The unpatched 0.19.0 npm distribution has integrity `sha512-jZA0QywbnspCb6oer17k1HGKUfzT35eWnSSWvBD7bpO9d4UQkJZ6rnjzHrmocFGC/pdi5rn4rdzPjXeDoT9Jig==`. The release source is `c67c4220f8e0442144f8f52470b79ed675e16d31` and includes #626. The published package exports the proxy. Its CLI uses the release's internal `CertIssuer` to select certificates from current route names. [Release](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) · [Issuer source](https://github.com/vercel-labs/portless/blob/c67c4220f8e0442144f8f52470b79ed675e16d31/packages/portless/src/certs.ts)
+
+Run the [native regression](tests/0.19.0/verify-native.mjs) separately with Bun 1.4.5 and 1.4.2 on Windows x64, with Git and OpenSSL available. Supply the unmodified npm package and a clean checkout at the release commit.
+
+```sh
+bun packages/portless/tests/0.19.0/verify-native.mjs <extracted-portless-package> <portless-release-source>
+```
+
+With Bun 1.4.5, a fresh fixture CA verified a nested hostname and a dynamically added hostname in a second configured TLD. A forced certificate-selection error preserved the existing route and the next request retried successfully. An unregistered in-TLD name completed a verified handshake and returned HTTP 404. An out-of-TLD name failed issuer selection. Two clients reused one backend socket, which closed when the loopback proxy shut down. The fixture used local temporary certificates and HTTP/1.1.
+
+With Bun 1.4.2 the first nested name failed with `ERR_TLS_CERT_ALTNAME_INVALID`. The two historical selectors remain available. Neither the upstream closure nor the successful 1.4.5 Windows fixture establishes application acceptance on the historical runtime or macOS arm64.

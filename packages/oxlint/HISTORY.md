@@ -13,3 +13,7 @@ The refreshed Windows x64 web profile paired the held Oxlint and plugins 1.90.0 
 ## 2026-11-28
 
 On Windows x64, a frozen Aube 2.11.0 installation paired Oxlint and plugins 1.95.0 with oxlint-tsgolint 7.0.2009. Running `oxlint --type-aware -c .oxlintrc.json -f unix repro.ts` produced exactly the two expected diagnostics for the render-scope write on line 36. The callback-local assignments on lines 12 and 25 were clean. The 1.90.0 hold still requires the affected application's unsuppressed lint and review checks. [Original reproduction](https://github.com/oxc-project/oxc/issues/28401) · [Published release](https://registry.npmjs.org/oxlint/1.95.0)
+
+## 2026-12-03
+
+A frozen Windows x64 installation paired Oxlint 1.96.0 and plugins 1.96.0 with oxlint-tsgolint 7.0.2009 on Bun 1.4.5. Unsuppressed type-aware lint reproduced both intended render-scope diagnostics at line 36 and accepted the callback-local assignments on lines 12 and 25. The 1.90.0 control also passed. The separate memo-closure fix #30561 merged after the 1.96.0 release. The application’s lint and review checks remain the switch criteria. [Original issue](https://github.com/oxc-project/oxc/issues/28401) · [Separate closure fix](https://github.com/oxc-project/oxc/pull/30561) · [Release](https://registry.npmjs.org/oxlint/1.96.0)

@@ -7,3 +7,7 @@ The public npm latest tag selected 3.6.0. On Windows x64, Bun 1.4.5 and Aube 2.1
 ## 2026-11-28
 
 Aube 2.11.0 rejected the current 3.6.0 release with `ERR_AUBE_TRUST_DOWNGRADE` in a clean single-package solve on Windows x64. The npm metadata still omits an attestation for that release. The full workspace installed frozen with 3.5.0 under the default policy. [Registry metadata](https://registry.npmjs.org/color-space/3.6.0)
+
+## 2026-12-03
+
+Aube 2.11.2 again rejected color-space 3.6.0 with `ERR_AUBE_TRUST_DOWNGRADE` during the default lockfile solve. The web profile kept 3.5.0 and passed frozen installation. Retry a newer publication under the same provenance policy. [Published metadata](https://registry.npmjs.org/color-space/3.6.0)

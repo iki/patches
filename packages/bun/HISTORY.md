@@ -17,3 +17,7 @@ The refreshed web profile ran each adapter in a fresh Bun 1.4.5 process with Und
 ## 2026-11-28
 
 On Windows x64 with Bun 1.4.5, the frozen web profile selected Undici 8.14.0 alongside Wrangler 4.169.0. The built-in Pool lacked `dispatch`. The installed Pool returned HTTP 200 and closed while preserving the native fetch identity. Native global fetch reached the loopback server despite the network-disabled MockAgent. The scoped adapter consumed the mock reply and exhausted its expectation. The two controls ran in separate Bun processes with the historical fixture's runtime assertion set to exactly 1.4.5. Both existing adapters remain required. [Published Undici](https://registry.npmjs.org/undici/8.14.0) · [Worker integration](../workers-sdk/HISTORY.md#2026-11-28)
+
+## 2026-12-03
+
+The frozen web Worker fixture used Bun 1.4.5, Undici 8.14.0, Wrangler 4.171.0 and Miniflare 5.20261201.0-beta. The installed Pool and dispatcher identity, loopback and cleanup tests passed. The historical Wrangler 4.158.0 profile passed the corresponding controls with Bun 1.4.2 and Undici 8.12.4. [Wrangler regression](../workers-sdk/HISTORY.md#2026-12-03)

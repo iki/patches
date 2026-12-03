@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed November 28, 2026. Bun #36098 and #42084 are closed as duplicates. The resolution request #17799 and shim issues #38840, #39247 and #48972 are open. PR #36102 closed unmerged as stale. PRs #27338, #38855, #39250 and #48985 remain open. The 2024 discussion #14859 is closed and answered. The [package record](README.md) gives the measured behavior.
+Reviewed December 3, 2026. Bun #36098 and #42084 were closed as duplicates. The resolution request #17799 and shim issues #38840, #39247 and #48972 remain open. PRs #36102 and #38855 closed unmerged as stale. The maintainer cited conflicts when closing the `connect.lookup` proposal #38855 on December 1. PRs #27338, #39250 and #48985 remain open. Jarred Sumner's open consolidation #46528 includes dispatcher work from #27338 and #39250. The 2024 discussion #14859 is closed and answered. [Closure of #38855](https://github.com/oven-sh/bun/pull/38855#issuecomment-7303191615) · [Consolidated proposal](https://github.com/oven-sh/bun/pull/46528) · [Package regression](README.md)
 
 - https://github.com/cloudflare/workers-sdk/issues/15717
 - https://github.com/cloudflare/workers-sdk/issues/15717#issuecomment-6451763734

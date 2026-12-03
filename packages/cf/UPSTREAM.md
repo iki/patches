@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed November 28, 2026. The config loader request #252 remains closed as not planned. PR #256 closed unmerged. PR #372 merged and resolved #207. The Bun module-hooks issue and proposal remain open.
+Reviewed December 3, 2026. The config loader request #252 remains closed as not planned. PR #256 closed unmerged. PR #372 merged and resolved #207. The Bun module-hooks issue and proposal remain open.
 
 - https://github.com/cloudflare/cf
 - https://github.com/cloudflare/cf/issues/207

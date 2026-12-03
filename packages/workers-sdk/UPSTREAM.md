@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed November 28, 2026. Workers SDK #15717 is closed after #15846 merged with an explicit Bun rejection. Miniflare #16644 remains open. Its proposed bundler change #16645 closed unmerged. The upstream policy and maintainer review still apply. The runtime prerequisite and prior package fork branches resolve to their recorded commits. The 4.169.0 fork starts from the upstream release commit. See the [package record](README.md) for the versioned distribution patch and local results.
+Reviewed December 3, 2026. Workers SDK #15717 is closed after #15846 merged with an explicit Bun rejection. Miniflare #16644 remains open. Its proposed bundler change #16645 closed unmerged. The upstream policy and maintainer review still apply. The runtime prerequisite and prior package fork branches resolve to their recorded commits. The 4.171.0 fork starts from its upstream release commit. See the [package record](README.md) for the versioned distribution patch and local results.
 
 - https://github.com/cloudflare/workers-sdk/issues/15717
 - https://github.com/cloudflare/workers-sdk/issues/15717#issuecomment-6451763734
@@ -47,3 +47,7 @@ Reviewed November 28, 2026. Workers SDK #15717 is closed after #15846 merged wit
 - https://github.com/iki/workers-sdk/commit/e7478dea71b0a0240aa6888099fec83d8b418198
 - https://github.com/iki/workers-sdk/tree/codex/bun-local-fetch-capability-4.169.0
 - https://github.com/iki/workers-sdk/blob/e7478dea71b0a0240aa6888099fec83d8b418198/downstream/VERIFIED-BUN-FETCH.md
+- https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.171.0
+- https://github.com/cloudflare/workers-sdk/commit/c7e9f2586e3f30cdcca9d575d9b18d5f7157577b
+- https://github.com/iki/workers-sdk/commit/dac38ed81d9332b9cd219ebf6213369a80b18c1b
+- https://github.com/iki/workers-sdk/blob/dac38ed81d9332b9cd219ebf6213369a80b18c1b/downstream/VERIFIED-BUN-FETCH.md

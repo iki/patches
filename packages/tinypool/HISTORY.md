@@ -11,3 +11,7 @@ The refreshed profiles select Oxfmt 0.79.0. From that formatter's own package, t
 ## 2026-11-28
 
 Oxfmt 0.80.0 declares Tinypool 2.2.0. In separate frozen Aube 2.11.0 installs on Windows x64, a probe resolved Tinypool through that formatter on Bun 1.4.5 and Bun 1.4.2. Both pristine forks omitted `windowsHide` and both patched forks set it to `true`. All four preserved piped stdio and the supplied environment, returned 42 from the child worker given 41, reaped it on destruction, and formatted JavaScript through Oxfmt. The existing 2.2.0 bundle covers the new formatter. [Published Oxfmt dependencies](https://registry.npmjs.org/oxfmt/0.80.0) · [Regression procedure](REGRESSION.md)
+
+## 2026-12-03
+
+Oxfmt 0.81.0 still selects Tinypool 2.2.0. On Windows x64 the published package omitted `windowsHide` when forking and the existing bundle set it to true. On both Bun 1.4.5 and 1.4.2, the fork kept its piped stdio and supplied environment, a real worker returned 42 for 41, worker shutdown reaped the child, and Oxfmt formatted stdin. [Oxfmt dependencies](https://registry.npmjs.org/oxfmt/0.81.0) · [Reproduction](REGRESSION.md)

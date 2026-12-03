@@ -15,3 +15,7 @@ The frozen web profile reproduced both TS2503 diagnostics and TS2578 with TypeSc
 ## 2026-11-28
 
 The frozen web profile on Windows x64 retested published AVIF 2.1.1 on Bun 1.4.5. TypeScript native-preview 7.0.0-dev.20260707.2 still reported two TS2503 errors for `EmscriptenWasm` and TS2578 on the filename control. With the catalog declaration mapped, the byte-array input passed and the independent filename case produced TS2322. The published encoder accepted `Uint8Array` and `ArrayBuffer` at runtime and produced identical 311-byte files. Its decoder recovered the 8 × 8 dimensions and channel order. [Published package](https://registry.npmjs.org/@jsquash%2favif/2.1.1) · [Type fixture](tests/types/avif-factory.ts)
+
+## 2026-12-03
+
+The published AVIF 2.1.1 encoder factory still failed the strict direct-import check in the frozen web profile. With the declaration adapter, the byte-buffer input passed and the filename input failed as expected. The real 8×8 WASM encode and decode produced 311-byte AVIF output with both input representations on Windows x64 and Bun 1.4.5. [Published package](https://registry.npmjs.org/@jsquash%2favif/2.1.1) · [Declaration test](tests/types/avif-factory.ts)

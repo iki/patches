@@ -16,7 +16,7 @@ selected before importing the document stack.
 To repeat either comparison, install its document lock in two fresh venvs.
 Replace only the lxml pin with 6.2.0 in the second copy. Run the parser probe
 from the package README and use MarkItDown to convert the same one-paragraph
-DOCX in both environments. [2026-11-20 lock](https://github.com/iki/patches/blob/5246238c70ae3d2fad828e1440b155992061b091/environments/document-extraction-pypi/requirements.lock) · [Current lock](../../environments/document-extraction-pypi/requirements.lock)
+DOCX in both environments. [2026-11-20 lock](https://github.com/iki/patches/blob/5246238c70ae3d2fad828e1440b155992061b091/environments/document-extraction-pypi/requirements.lock) · [2026-11-28 lock](https://github.com/iki/patches/blob/e916e0ba4194d62d242c5890c6f94985962768ce/environments/document-extraction-pypi/requirements.lock)
 
 With 6.1.3, the intermediate XML retained the namespace declaration and
 `w:body`. With 6.2.0, the output contained unqualified `document` and
@@ -38,3 +38,25 @@ round trip and Markdown rendering probes.
 
 The 6.2.0 release includes security fixes. The 6.1.3 fixture records the
 compatibility failure and its passing control. [6.1.3 release files](https://pypi.org/project/lxml/6.1.3/#files) · [6.2.0 release files](https://pypi.org/project/lxml/6.2.0/#files) · [Release notes](https://github.com/lxml/lxml/blob/lxml-6.2.0/CHANGES.txt)
+
+## 2026-12-03
+
+Retired `lxml-docx-namespace` and the Windows document fixture’s 6.1.3 hold
+after published 6.2.1 passed the parser and DOCX regressions. Stefan Behnel
+corrected the callback condition for parser targets without `end_ns()`.
+[Source fix](https://github.com/lxml/lxml/commit/588e38914a5ac2e348097c6f9dc57e20e9e6d135) · [6.2.1 release notes](https://lxml.de/6.2/changes-6.2.1.html) · [Upstream report](https://bugs.launchpad.net/lxml/+bug/2178248)
+
+On Windows x86-64 with CPython 3.14.10, MarkItDown 0.1.10, Beautiful Soup
+4.15.0 and Mammoth 1.13.0, the 6.2.1 wheel delivered the prefix and URI
+to `start()`. After Beautiful Soup serialized the generated one-paragraph
+DOCX’s XML, the body still had its WordprocessingML namespace. MarkItDown
+extracted the expected text. Substituting only lxml 6.2.0 in a separate
+process yielded an empty map, an unqualified body and Mammoth’s missing-body
+error. Repeating both cases with the previous MarkItDown 0.1.9 gave the same
+results. The CPython 3.14 Windows x86-64 6.2.1 wheel SHA-256 was
+`4507e3c6e0586c7d26aae76afe0c397a438f428ec8b9924ed60b2a482b6c24c7`.
+[6.2.1 release files](https://pypi.org/project/lxml/6.2.1/#files)
+
+The frozen 38-wheel environment passed `pip check` and converted DOCX, PDF,
+PPTX and XLSX fixtures. The generated PDF round trip and Markdown rendering
+also passed. [Parser probe](README.md#lxml-docx-namespace) · [Document lock](../../environments/document-extraction-pypi/requirements.lock)
