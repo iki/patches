@@ -16,21 +16,21 @@ bun = ["1.4.5", "1.4.2"]
 rust = "1.100.1"
 # OpenDataLoader uses the first JDK. Android keeps its Java 21 LTS line.
 java = ["temurin-27.0.1.1+4", "temurin-21.0.13.1+2.0.LTS"]
-aube = "2.11.2"
+aube = "2.11.3"
 # Select the CLI matching the build-output format of the profile.
-cloudflare-cf = ["1.0.0-rc.7", "1.0.0-beta.27"]
-xcodegen = { version = "2.49.0", os = ["macos"] }
-fnox = "1.51.0"
+cloudflare-cf = ["1.1.0", "1.0.0-beta.27"]
+xcodegen = { version = "2.49.1", os = ["macos"] }
+fnox = "1.52.0"
 age = "1.4.0"
-gh = "2.106.0"
-codex = "0.173.0"
+gh = "2.107.0"
+codex = "0.177.4"
 fd = "10.5.2"
 ripgrep = "16.0.0"
 xz = { version = "5.8.5", os = ["windows"], asset_pattern = "xz-{{version}}-windows.zip", bin_path = "bin_x86-64" }
 zstd = { version = "1.6.0", os = ["windows"], asset_pattern = "zstd-v{{version}}-win64.zip" }
-xz-unix = { version = "5.8.3", os = ["linux", "macos"] }
+xz-unix = { version = "5.8.5", os = ["linux", "macos"] }
 zstd-unix = { version = "1.6.0", os = ["linux", "macos"] }
-python = ["3.15.2", "3.14.10"]
+python = ["3.15.3", "3.14.11"]
 
 [settings]
 auto_install = false

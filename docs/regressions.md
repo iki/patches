@@ -19,15 +19,20 @@ The catalog gate verifies registered artifacts and provenance. Run the package r
 
 ## Upstream fixtures and procedures
 
-The December 3 web profile installs Wrangler 4.171.0, Miniflare
-5.20261201.0-beta and Undici 8.14.0. Stage the same Wrangler fixtures listed
-above. Compare the pristine install with the 4.171.0 bundle and both Bun
-preloads. The mobile profile retains Wrangler 4.158.0.
+The web profile installs Wrangler 4.173.1, Miniflare 5.20261208.1 and Undici
+8.14.1. In the staged fixture directory, use the [4.173.1 resolver and its
+test](../packages/workers-sdk/adapters/4.173.1/) as siblings of the dispatcher
+and verified-fetch modules. Keep their filenames. Run the resolver test with
+Bun 1.4.5 to check Miniflare’s own 8.13.1 constructor and dispatcher against
+the separate project copy. Run the local harness with the pristine package
+and again with the 4.173.1 bundle. Require HTTP 503 before the patch and
+HTTP 200 plus both direct routes, rejection controls and shutdown afterwards.
+The mobile fixture uses the original resolver with Wrangler 4.158.0.
 
-For cf 1.0.0-rc.7 with direct Config rc.7 and Build Output Utils rc.8, and CLI-resolved Config rc.5 and Build Output Utils rc.6, stage [the v1 writer and its test](../packages/cf/adapters/1.0.0-rc.2/)
+For cf 1.1.0 with Config 1.1.1 and Build Output Utils 1.0.2 resolved both directly and by the CLI, stage [the v1 writer and its test](../packages/cf/adapters/1.0.0-rc.2/)
 under the installed web profile. Run `bun test ./regression-fixtures/packages/cf/adapters/1.0.0-rc.2/bun-prebuilt.test.mjs`.
-The historical cf fixture checks the v0 output layout. For Tauri CLI 2.13.0
-stage the guarded fixture and the [unguarded native callback test](../packages/tauri/tests/2.13.0/native-callbacks.test.mjs). Run each in a separate Bun process and check completion, rejection and cleanup. [Verified results](../packages/tauri/HISTORY.md)
+The historical cf fixture checks the v0 output layout. For Tauri CLI 2.13.1
+stage the guarded fixture and the [unguarded native callback test](../packages/tauri/tests/2.13.1/native-callbacks.test.mjs). Run each in a separate Bun process and check completion, rejection and cleanup. [Verified results](../packages/tauri/HISTORY.md)
 The [Portless 0.19.0 native fixture](../packages/portless/tests/0.19.0/verify-native.mjs)
 takes the pristine published package directory and a clean source checkout
 at the release commit for its certificate signer.
@@ -35,7 +40,7 @@ at the release commit for its certificate signer.
 | Catalog entry | Where to run it | Required evidence |
 | --- | --- | --- |
 | [`avif-encoder-types`](../packages/jsquash-avif/README.md#avif-encoder-types) | Use the recorded jSquash fork and its pinned compiler. The [type fixture](../packages/jsquash-avif/tests/types/avif-factory.ts) and [strict config](../packages/jsquash-avif/tests/types/tsconfig.json) belong in upstream `test/types/`, next to its `packages/avif/` tree at the expected relative depth. From upstream `test/` run its installed `tsc -p types/tsconfig.json`. | For @jsquash/avif 2.1.1 test byte-buffer acceptance and rejection of filename strings, with library checking enabled. The [declaration adapter](../packages/jsquash-avif/adapters/encoder.d.ts) and [source proposal](../packages/jsquash-avif/proposals/encoder-types.patch) have different installation layouts. Run a real WASM raster encode against the published candidate without the adapter before retirement. |
-| [`tinypool-windows-hide-process-workers`](../packages/tinypool/README.md#tinypool-windows-hide-process-workers) | Implement the [regression procedure](../packages/tinypool/REGRESSION.md) in the installed formatter environment on Windows. The catalog supplies this procedure. | Resolve the exact transitive Tinypool 2.2.0 from Oxfmt 0.81.0 (earlier profiles used 0.74.0, 0.76.0, 0.79.0 and 0.80.0). In isolation intercept the fork before starting a process. Require one invocation with `windowsHide: true`, piped stdio and preserved environment. Then run the real 41-to-42 worker task, await worker destruction and run the actual formatter. |
+| [`tinypool-windows-hide-process-workers`](../packages/tinypool/README.md#tinypool-windows-hide-process-workers) | Implement the [regression procedure](../packages/tinypool/REGRESSION.md) in the installed formatter environment on Windows. The catalog supplies this procedure. | Resolve the exact transitive Tinypool 2.2.0 from Oxfmt 0.82.0 (earlier profiles used 0.74.0, 0.76.0, 0.79.0, 0.80.0 and 0.81.0). In isolation intercept the fork before starting a process. Require one invocation with `windowsHide: true`, piped stdio and preserved environment. Then run the real 41-to-42 worker task, await worker destruction and run the actual formatter. |
 | [`oxlint-immutability-1-91`](../packages/oxlint/README.md#oxlint-immutability-1-91) | Use a representative React source triggering the original immutability rule and its real type-aware configuration. The [hold record](../packages/oxlint/HISTORY.md) supplies the disposition. | Run Oxlint and matching plugins at the held 1.90.0 pin, reproduce the 1.91.0 regression, then run an eligible release containing the fix (first recorded 1.92.0). Require the affected rule with no suppression and the full applicable lint and review checks. |
 
 For a strict consumer test of the AVIF declaration adapter with `@jsquash/avif@2.1.1`, map the exact module name `@jsquash/avif/codec/enc/avif_enc.js` to the catalog's `packages/jsquash-avif/adapters/encoder.d.ts` in the fixture's TypeScript `compilerOptions.paths`. Use a path relative to the fixture configuration and keep `skipLibCheck: false`. With TypeScript 5.8.3, ambient inclusion alone still checks the published declaration and reports two TS2503 diagnostics. The mapped fixture checks byte-buffer acceptance and filename-string rejection. Run the WASM raster encode separately to verify runtime behavior.
