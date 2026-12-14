@@ -21,3 +21,9 @@ On Windows x64 with Bun 1.4.5, the frozen web profile selected Undici 8.14.0 alo
 ## 2026-12-03
 
 The frozen web Worker fixture used Bun 1.4.5, Undici 8.14.0, Wrangler 4.171.0 and Miniflare 5.20261201.0-beta. The installed Pool and dispatcher identity, loopback and cleanup tests passed. The historical Wrangler 4.158.0 profile passed the corresponding controls with Bun 1.4.2 and Undici 8.12.4. [Wrangler regression](../workers-sdk/HISTORY.md#2026-12-03)
+
+## 2026-12-14
+
+Wrangler 4.173.1 and Miniflare 5.20261208.1 declare Undici 8.13.1. On Windows x64 with Bun 1.4.5, the project’s direct Undici 8.14.1 passed the standalone Pool and dispatcher tests. With the earlier resolver, the patched Worker HTTP request still timed out in three runs. Substituting 8.14.0 also timed out. After Pete Bacon Darwin’s [transport change](https://github.com/cloudflare/workers-sdk/pull/17250), Miniflare recovers the dispatcher from a request only if the constructor belongs to its own Undici installation. The direct copy failed that identity check.
+
+The [versioned resolver](../workers-sdk/adapters/4.173.1/bun-undici-resolution.mjs) follows Wrangler to Miniflare’s physical installation. The [dispatcher identity test](../workers-sdk/adapters/4.173.1/bun-undici-resolution.test.mjs) verified the mismatched direct copy, the matching constructor, the exact dispatcher and a network-disabled mock response. The Pool and loopback tests also passed. Native global fetch still reached the origin despite the supplied dispatcher. The scoped fetch consumed the expectation. The mobile profile retained the project-level resolver with Bun 1.4.2 and Undici 8.12.4. [Signed resolver](https://github.com/iki/workers-sdk/commit/39133c31176399c286f5bf1853ecc42a99d13d7b) · [Worker results](../workers-sdk/HISTORY.md#2026-12-14)

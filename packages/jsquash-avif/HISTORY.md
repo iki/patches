@@ -19,3 +19,7 @@ The frozen web profile on Windows x64 retested published AVIF 2.1.1 on Bun 1.4.5
 ## 2026-12-03
 
 The published AVIF 2.1.1 encoder factory still failed the strict direct-import check in the frozen web profile. With the declaration adapter, the byte-buffer input passed and the filename input failed as expected. The real 8×8 WASM encode and decode produced 311-byte AVIF output with both input representations on Windows x64 and Bun 1.4.5. [Published package](https://registry.npmjs.org/@jsquash%2favif/2.1.1) · [Declaration test](tests/types/avif-factory.ts)
+
+## 2026-12-14
+
+AVIF 2.1.1 still failed the strict encoder import on Windows x64. The adapter accepted byte buffers and rejected the filename control. The real WASM encoder produced identical 311-byte results from Uint8Array and ArrayBuffer input, and both decoded to 8×8. PR #115 remains mergeable with maintainer edits enabled. [Published package](https://registry.npmjs.org/@jsquash%2favif/2.1.1) · [PR #115](https://github.com/jamsinclair/jSquash/pull/115)

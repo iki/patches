@@ -59,4 +59,15 @@ results. The CPython 3.14 Windows x86-64 6.2.1 wheel SHA-256 was
 
 The frozen 38-wheel environment passed `pip check` and converted DOCX, PDF,
 PPTX and XLSX fixtures. The generated PDF round trip and Markdown rendering
-also passed. [Parser probe](README.md#lxml-docx-namespace) · [Document lock](../../environments/document-extraction-pypi/requirements.lock)
+also passed. [Parser probe](README.md#lxml-docx-namespace) · [December 3 lock](https://github.com/iki/patches/blob/0fbba809bb504ed0aea8e6e7d6247bf97dc9caf2/environments/document-extraction-pypi/requirements.lock)
+
+## 2026-12-14
+
+Repeated the namespace and DOCX checks after upgrading CPython to 3.14.11
+and Mammoth to 1.13.1 on Windows x86-64. With MarkItDown 0.1.10 and
+Beautiful Soup 4.15.0, the same lxml 6.2.1 wheel preserved the namespace
+map and the WordprocessingML body. MarkItDown extracted the paragraph.
+Substituting only lxml 6.2.0 again produced an empty map, an unqualified
+body and Mammoth’s missing-body error. The fresh 38-wheel install passed
+`pip check` and converted all four document formats.
+[Document lock](../../environments/document-extraction-pypi/requirements.lock) · [Mammoth release](https://pypi.org/project/mammoth/1.13.1/)

@@ -15,3 +15,7 @@ Oxfmt 0.80.0 declares Tinypool 2.2.0. In separate frozen Aube 2.11.0 installs on
 ## 2026-12-03
 
 Oxfmt 0.81.0 still selects Tinypool 2.2.0. On Windows x64 the published package omitted `windowsHide` when forking and the existing bundle set it to true. On both Bun 1.4.5 and 1.4.2, the fork kept its piped stdio and supplied environment, a real worker returned 42 for 41, worker shutdown reaped the child, and Oxfmt formatted stdin. [Oxfmt dependencies](https://registry.npmjs.org/oxfmt/0.81.0) · [Reproduction](REGRESSION.md)
+
+## 2026-12-14
+
+Oxfmt 0.82.0 resolves Tinypool 2.2.0. On Windows x64 with Bun 1.4.5 and 1.4.2 the stock fork omitted `windowsHide` and the existing patch set it to true. Both installations preserved piped stdio and the supplied environment, returned 42 for 41, reaped the worker and formatted stdin. GitHub now reports two failed runs on PR #146 with zero jobs listed. [Oxfmt manifest](https://registry.npmjs.org/oxfmt/0.82.0) · [Worker procedure](REGRESSION.md) · [Workflow results](UPSTREAM.md)

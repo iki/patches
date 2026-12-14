@@ -2,7 +2,7 @@
 
 Related packages: portless, bun. [History](HISTORY.md) · [Upstream references](UPSTREAM.md).
 
-On December 3, 2026, unpatched Portless 0.19.0 passed the generated-certificate regression on Bun 1.4.5 for Windows x64. Bun 1.4.2 failed the first nested hostname check. The installable bundles target 0.15.12 and 0.16.0 on Bun 1.4.2. [Published release](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) · [Verification](HISTORY.md#2026-12-03)
+On December 14, 2026, unpatched Portless 0.19.0 passed the generated-certificate regression on Bun 1.4.5 for Windows x64. Bun 1.4.2 failed the first nested hostname check. The installable bundles target 0.15.12 and 0.16.0 on Bun 1.4.2. [Published release](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) · [Verification](HISTORY.md#2026-12-03)
 
 ## portless-bun-tls
 

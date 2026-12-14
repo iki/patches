@@ -1,6 +1,8 @@
 # Upstream and fork references
 
-Reviewed December 3, 2026. The config loader request #252 remains closed as not planned. PR #256 closed unmerged. PR #372 merged and resolved #207. The Bun module-hooks issue and proposal remain open.
+Reviewed December 14, 2026. The config loader request #252 remains closed as not planned. PR #256 closed unmerged. PR #372 merged and resolved #207. Bun #27369 and draft PR #35690 remain open.
+
+In #50349, 7heMech reported the missing `module.registerHooks` export with cf 1.0 on Bun 1.4.5. The follow-up acceptance case closed as not planned because cirospaciari's open compatibility PR already implements the hooks. At the reviewed head, Bun exposes the function when acting as Node. The upstream test still expects `undefined` under plain Bun. Check both invocation modes and cf's own loader guard before retiring the prebuilt path. [Issue #50349](https://github.com/oven-sh/bun/issues/50349) · [Closure of #50407](https://github.com/oven-sh/bun/issues/50407#issuecomment-7599954348) · [PR #50052](https://github.com/oven-sh/bun/pull/50052) · [Mode-specific tests](https://github.com/oven-sh/bun/blob/018b90dbabec07751bd23a5d7b08210afefc8aa1/test/js/node/module/node-module-module.test.js#L1965-L1979)
 
 - https://github.com/cloudflare/cf
 - https://github.com/cloudflare/cf/issues/207

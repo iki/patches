@@ -11,3 +11,7 @@ Aube 2.11.0 rejected the current 3.6.0 release with `ERR_AUBE_TRUST_DOWNGRADE` i
 ## 2026-12-03
 
 Aube 2.11.2 again rejected color-space 3.6.0 with `ERR_AUBE_TRUST_DOWNGRADE` during the default lockfile solve. The web profile kept 3.5.0 and passed frozen installation. Retry a newer publication under the same provenance policy. [Published metadata](https://registry.npmjs.org/color-space/3.6.0)
+
+## 2026-12-14
+
+Aube 2.11.3 rejected npm’s latest color-space 3.6.0 with `ERR_AUBE_TRUST_DOWNGRADE` during an isolated lock solve on Windows x64. The frozen web profile installed 3.5.0 with the default trust policy. Keep that pin until a published release passes both checks. [Package metadata](https://registry.npmjs.org/color-space/3.6.0)

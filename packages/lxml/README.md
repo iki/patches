@@ -3,10 +3,10 @@
 ## lxml-docx-namespace
 
 The Windows document-extraction environment uses the unmodified lxml 6.2.1
-wheel. On December 3, 2026 its parser passed the declared namespace to a
+wheel. On December 14, 2026, its parser passed the declared namespace to a
 target that implements `start()` without `end_ns()`. Beautiful Soup preserved
 the namespaced WordprocessingML body and MarkItDown extracted the DOCX
-paragraph. This retires the 6.1.3 compatibility hold. [Verified release](https://pypi.org/project/lxml/6.2.1/) · [Package history](HISTORY.md#2026-12-03) · [Document lock](../../environments/document-extraction-pypi/requirements.lock)
+paragraph. The catalog retired the 6.1.3 compatibility hold on December 3. [Verified release](https://pypi.org/project/lxml/6.2.1/) · [Package history](HISTORY.md#2026-12-14) · [Document lock](../../environments/document-extraction-pypi/requirements.lock)
 
 This parser probe exercises the original failure. The target receives both
 the expanded tag and its declared prefix.

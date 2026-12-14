@@ -23,3 +23,7 @@ Published CLI 2.12.6 again completed 160 guarded version launches and 160 unguar
 ## 2026-12-03
 
 The Windows x64 profile selected CLI 2.13.0. Both Bun 1.4.5 and Bun 1.4.2 completed 160 unguarded callback launches, delivered the genuine write rejection, and wrote the expected completion file. The guarded fixture passed 160 CLI launches plus callback success, rejection and handle cleanup on each runtime. The adapter remains available pending identification of the original upstream repair and packaged application acceptance. [Published CLI](https://registry.npmjs.org/@tauri-apps%2fcli/2.13.0) · [2.13.0 regression](tests/2.13.0/native-callbacks.test.mjs)
+
+## 2026-12-14
+
+With CLI 2.13.1 on Windows x64, Bun 1.4.5 and 1.4.2 each completed 160 unguarded launches and 160 guarded launches. Both fixtures observed the expected completion file and genuine rejection. The lifetime test also verified cleanup for both outcomes. The adapter remains available until the upstream repair is identified and an unguarded packaged build passes. [Release](https://registry.npmjs.org/@tauri-apps%2fcli/2.13.1) · [Callback fixture](tests/2.13.1/native-callbacks.test.mjs)
