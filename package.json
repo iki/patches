@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "packageManager": "aube@2.11.3",
+  "packageManager": "aube@2.12.1",
   "engines": {
     "bun": "1.4.5"
   },

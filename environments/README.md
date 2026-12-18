@@ -9,7 +9,7 @@ evidence. The root catalog verifier keeps its dependency-free runtime.
 
 In this directory run `mise install` explicitly. The local configuration records
 the tool versions, backend aliases and operating-system filters. Each Python
-environment selects its interpreter with `.python-version`. Bun 1.4.5 and Aube 2.11.3 are the project defaults. Select Bun 1.4.2 explicitly for historical mobile regressions.
+environment selects its interpreter with `.python-version`. Bun 1.4.5 and Aube 2.12.1 are the project defaults. Select Bun 1.4.2 explicitly for historical mobile regressions.
 
 Direct launches select the physical executable for the named package and version.
 Use the catalog's pinned tool launcher for Aube and Bun. For other tools resolve
@@ -20,7 +20,7 @@ requirements in the inventory.
 
 The web profile selects cf 1.1.0 for v1 build output. Mobile retains cf 1.0.0-beta.27 until its reader accepts v1. The Windows OpenDataLoader conversion used Temurin 27. Android keeps the current Temurin 21 LTS build until its Gradle toolchain supports the newer JDK and a clean build passes for the selected ABI. Mise keys for the two JDKs are recorded in `mise.toml`. XcodeGen 2.49.1 is selected for macOS. The published release was checked from Windows. [XcodeGen release](https://github.com/yonaskolb/XcodeGen/releases/tag/2.49.1)
 
-On December 14, 2026, the Windows x64 executables for XZ 5.8.5 and Zstandard 1.6.0 matched the published release archives and passed compression and decompression. The Linux and macOS conda-forge channels selected xz-tools 5.8.5 and zstd 1.6.0. [XZ release](https://github.com/tukaani-project/xz/releases/tag/v5.8.5) · [Zstandard release](https://github.com/meta/zstd/releases/tag/v1.6.0) · [xz-tools builds](https://anaconda.org/conda-forge/xz-tools/files) · [zstd builds](https://anaconda.org/conda-forge/zstd/files)
+On December 18, 2026, the Windows x64 executables for XZ 5.8.5 and Zstandard 1.6.0 matched the published release archives and passed compression and decompression. The Linux and macOS conda-forge channels selected xz-tools 5.8.5 and zstd 1.6.0. [XZ release](https://github.com/tukaani-project/xz/releases/tag/v5.8.5) · [Zstandard release](https://github.com/meta/zstd/releases/tag/v1.6.0) · [xz-tools builds](https://anaconda.org/conda-forge/xz-tools/files) · [zstd builds](https://anaconda.org/conda-forge/zstd/files)
 
 ## JavaScript
 
@@ -56,7 +56,7 @@ cargo metadata --locked --format-version 1 --filter-platform x86_64-pc-windows-m
 cargo check --locked
 ```
 
-On December 14, 2026, the locked Windows x64 graph contained 229 nodes and
+On December 18, 2026, the locked Windows x64 graph contained 229 nodes and
 `cargo check --locked` passed with Rust 1.100.1. Native SDKs, linkers and targets
 must be available for the platforms being exercised.
 
@@ -75,13 +75,14 @@ python -I -m pip --isolated check
 ```
 
 Replace the placeholder with `document-extraction-pypi` or
-`retrieval-benchmark-pypi`. On 2026-12-14 both locks passed a clean wheel
+`retrieval-benchmark-pypi`. On 2026-12-18 both locks passed a clean wheel
 install and `pip check` on Windows x86-64 with CPython 3.14.11. The 38-wheel
 document environment converted DOCX, PDF, PPTX and XLSX fixtures to Markdown,
-read back a generated PDF and rendered Markdown. The 84-wheel retrieval environment stored two vectors
+read back a generated PDF with [pypdf 7.4.1](https://pypi.org/project/pypdf/7.4.1/) and rendered Markdown with
+[markdown-it-py 4.4.0](https://pypi.org/project/markdown-it-py/4.4.0/). The 84-wheel retrieval environment stored two vectors
 in a local Chroma collection and returned the expected nearest neighbor.
 The document environment uses lxml 6.2.1. The released parser preserves the
-WordprocessingML namespace during DOCX conversion. [DOCX regression](../packages/lxml/HISTORY.md#2026-12-14)
+WordprocessingML namespace during DOCX conversion. [DOCX regression](../packages/lxml/HISTORY.md#2026-12-18)
 
 Both environments resolve ONNX Runtime 1.32.0. Retry CPython 3.15 after a
 Windows x86-64 ONNX Runtime wheel for its ABI becomes available, then rerun the
@@ -101,11 +102,13 @@ a specific runtime test.
 | Distribution | Install and verify |
 |---|---|
 | Xberg 1.5.5 on Windows | The published Windows x64 ZIP matched SHA-256 `007f2eb429d982bd1d5858ca5599c23f544bff922dc3e37996eb77e315be3d6b`. Its executable (SHA-256 `58ead884e1fea5bb044f8b906c68a3628ece7934c9a7509f09c1cefda992e1ec`) reported 1.5.5 and extracted the expected text from a generated PDF. [Release](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) |
-| Marker 2.2.1 | The 68 Windows wheels installed on CPython 3.14.11, including Indra OCR 1.2.0, Surya OCR 0.24.1 and Pillow 13.0.0. `pip check` and the `--help` commands for `marker`, `marker_single` and `surya_ocr` passed. With OCR disabled, Marker’s `PdfProvider` extracted the expected text from a generated PDF. Indra requires ONNX Runtime, which lacks a CPython 3.15 Windows wheel. Retry on publication of a compatible wheel, then verify the CLI, helper lifetime and an offline conversion. [Marker](https://pypi.org/project/marker-pdf/2.2.1/) · [Surya](https://pypi.org/project/surya-ocr/0.24.1/) |
+| Marker 2.2.1 | The 68 Windows wheels installed on CPython 3.14.11, including Indra OCR 1.3.1, Surya OCR 0.24.1 and Pillow 13.0.0. `pip check` and the `--help` commands for `marker`, `marker_single` and `surya_ocr` passed. With OCR disabled, Marker’s `PdfProvider` extracted the expected text from a generated PDF. Indra requires ONNX Runtime, which lacks a CPython 3.15 Windows wheel. Retry on publication of a compatible wheel, then verify the CLI, helper lifetime and an offline conversion. [Marker](https://pypi.org/project/marker-pdf/2.2.1/) · [Surya](https://pypi.org/project/surya-ocr/0.24.1/) |
 | MinerU 4.4.6 | The 119-distribution graph installed on CPython 3.14.11 using the published Jieba 0.42.1 source archive and wheels for the other packages. `pip check` and `mineru --help` passed. MinerU parsed a generated CSV table and rendered its cell values as Markdown. Retry CPython 3.15 when ONNX Runtime DirectML supplies a compatible wheel. Retire the Jieba source exception after a Windows wheel-only install, `pip check` and parse pass. [MinerU](https://pypi.org/project/mineru/4.4.6/) · [Jieba](https://pypi.org/project/jieba/0.42.1/#files) |
-| Docling Slim 2.158.0 | The standard extra installed from 109 wheels on Windows x86-64 with CPython 3.14.11. `pip check` and `docling --help` passed. The document converter read the paragraph from a generated DOCX. On CPython 3.15.3, Docling Core 2.110.0 requires tree-sitter >=0.25 and <0.27, which lacks a compatible Windows wheel. Retry when that range supplies a wheel or Docling accepts a release that does, then verify the CLI and an offline OCR conversion. [Release](https://pypi.org/project/docling-slim/2.158.0/) |
-| OpenDataLoader PDF 2.6.0 | The wheel installed on Windows x86-64 with CPython 3.15.3 and passed `pip check`. A generated PDF converted to Markdown with the expected text using Temurin 27.0.1.1+4. [Release](https://pypi.org/project/opendataloader-pdf/2.6.0/) |
+| Docling Slim 2.159.1 | The standard extra installed from 109 wheels on Windows x86-64 with CPython 3.14.11. `pip check` and `docling --help` passed. The document converter read the paragraph from a generated DOCX. On CPython 3.15.3, Docling Core 2.110.0 requires tree-sitter >=0.25 and <0.27, which lacks a compatible Windows wheel. Retry when that range supplies a wheel or Docling accepts a release that does, then verify the CLI and an offline OCR conversion. [Release](https://pypi.org/project/docling-slim/2.159.1/) |
+| OpenDataLoader PDF 2.7.0 | The wheel installed on Windows x86-64 with CPython 3.15.3 and passed `pip check`. A generated PDF converted to Markdown with the expected text using Temurin 27.0.1.1+4. [Release](https://pypi.org/project/opendataloader-pdf/2.7.0/) |
 | OmniVoice 0.2.1 | Check out source commit `08be0b4ccbac3e13e374e86fbfead4b4cac343e2` and install it in a dedicated Python 3.10+ environment following its pinned instructions. Select a compatible device-specific PyTorch/Torchaudio build (2.4 or newer) and Transformers (5.3 or newer). Record physical FFmpeg and FFprobe paths. The optional model snapshot is `3fc979d1cd72492cd679c5ac2611e0d7ac047ba1`. Verify code and models independently before a local smoke test. [Pinned source](https://github.com/k2-fsa/OmniVoice/tree/08be0b4ccbac3e13e374e86fbfead4b4cac343e2) · [Model snapshot](https://huggingface.co/k2-fsa/OmniVoice/tree/3fc979d1cd72492cd679c5ac2611e0d7ac047ba1) |
+
+The December 14 Windows environments used CPython 3.14.11 and 3.15.3, pypdf 7.3.1, markdown-it-py 4.3.0, Docling Slim 2.158.0, Marker 2.2.1, Indra OCR 1.2.0, Surya OCR 0.24.1, MinerU 4.4.6 and OpenDataLoader PDF 2.6.0. [December 14 inputs and locks](https://github.com/iki/patches/tree/c83f5679684757c3adf3a7ee83016a7745960e19/environments)
 
 The December 3 Windows environments used CPython 3.14.10 and 3.15.2, Docling Slim 2.156.0, Marker 2.2.1, Surya OCR 0.24.0, MinerU 4.3.0 and OpenDataLoader PDF 2.5.24. [December 3 inputs and locks](https://github.com/iki/patches/tree/0fbba809bb504ed0aea8e6e7d6247bf97dc9caf2/environments)
 
@@ -140,11 +143,18 @@ The Windows Vulkan helper b12969 had ZIP SHA-256
 executable SHA-256 `e2043b647441edcae998ba937673116c11646ff313532cd095660bb5f8d0dc7b`.
 [Earlier release](https://github.com/ggml-org/llama.cpp/releases/tag/b12969)
 
-The current Windows Vulkan helper is llama.cpp b13171. Its release ZIP matched
-SHA-256 `71436f810fce3195ce5f90603184cc14da31f5401c60d1624ef8c723ff74a0cd`.
+The Windows Vulkan helper b13171 had ZIP SHA-256
+`71436f810fce3195ce5f90603184cc14da31f5401c60d1624ef8c723ff74a0cd` and
+executable SHA-256 `8f3d4c007ce18d85ceb1258030510c4270a4a6d4cc6273a29ac348d4a580f9a9`.
+[Earlier release](https://github.com/ggml-org/llama.cpp/releases/tag/b13171)
+
+The [llama.cpp v1.2.0 release](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0)
+did not include a Windows x64 Vulkan archive. The latest published Windows x64
+Vulkan build on December 18 was the prerelease b13435. Its ZIP matched
+SHA-256 `3944d9c22ea564b768eff65086dd701686912b9d4c4f88306dff6fe9c35fffc4`.
 The `llama-server.exe` SHA-256 was
-`8f3d4c007ce18d85ceb1258030510c4270a4a6d4cc6273a29ac348d4a580f9a9`.
-It reported build 13171, served a healthy loopback response using an empty model
+`5112dd775d8689f0fb4383c5353db9ac1e652ef98639b82b508fc306df721c4e`.
+It reported build 13435, served a healthy loopback response using an empty model
 directory, and terminated. Model-backed conversion and helper lifetime under
 Surya remain unverified. MinerU and Docling also await their model and accelerator
-checks. [Windows helper release](https://github.com/ggml-org/llama.cpp/releases/tag/b13171)
+checks. [Windows helper release](https://github.com/ggml-org/llama.cpp/releases/tag/b13435)
