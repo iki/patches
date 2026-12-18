@@ -25,3 +25,7 @@ With cf 1.0.0-rc.7 and Bun 1.4.5 on Windows x64, the existing v1 helper produced
 ## 2026-12-14
 
 The web profile moved from cf 1.0.0-rc.7 to stable 1.1.0. Both the CLI and the direct dependencies resolved Config 1.1.1 and Build Output Utils 1.0.2. On Windows x64 with Bun 1.4.5, the v1 adapter validated object and function configs and the CLI reader accepted both outputs. The fixture also checked assets, invalid input, retry after a missing bundle and preservation of existing output. Both native loader paths still rejected both config forms under Bun. Mobile retained its v0 reader and passed with cf 1.0.0-beta.27 on Bun 1.4.2. [Published package](https://registry.npmjs.org/cf/1.1.0) · [V1 fixture](adapters/1.0.0-rc.2/bun-prebuilt.test.mjs)
+
+## 2026-12-18
+
+With cf 1.1.0, both the project and the CLI resolved [Config 1.3.0](https://registry.npmjs.org/@cloudflare%2fconfig/1.3.0) and [Build Output Utils 1.0.4](https://registry.npmjs.org/@cloudflare%2fbuild-output-utils/1.0.4), replacing 1.1.1 and 1.0.2. The earlier lock kept the CLI at 1.1.1 and 1.0.2 while the direct dependencies advanced. A fresh solve aligned the versions. In both installations the native loader paths rejected object and function configs on Bun 1.4.5 for Windows x64. The v1 adapter passed the object, function, Worker and asset checks. The mobile beta.27 fixture passed with v0 on Bun 1.4.2. Retain the helper until the CLI loads these configs natively and accepts the generated output. [Loader issue](https://github.com/cloudflare/cf/issues/252)

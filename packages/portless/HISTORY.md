@@ -43,3 +43,7 @@ bun packages/portless/tests/0.19.0/verify-native.mjs <extracted-portless-package
 With Bun 1.4.5, a fresh fixture CA verified a nested hostname and a dynamically added hostname in a second configured TLD. A forced certificate-selection error preserved the existing route and the next request retried successfully. An unregistered in-TLD name completed a verified handshake and returned HTTP 404. An out-of-TLD name failed issuer selection. Two clients reused one backend socket, which closed when the loopback proxy shut down. The fixture used local temporary certificates and HTTP/1.1.
 
 With Bun 1.4.2 the first nested name failed with `ERR_TLS_CERT_ALTNAME_INVALID`. The two historical selectors remain available. Neither the upstream closure nor the successful 1.4.5 Windows fixture establishes application acceptance on the historical runtime or macOS arm64.
+
+## 2026-12-18
+
+Unmodified [0.19.0](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) again passed the generated-certificate hostname matrix on Bun 1.4.5 for Windows x64 and failed with `ERR_TLS_CERT_ALTNAME_INVALID` on Bun 1.4.2. The mobile 0.15.12 control still needed its existing bundle. Keep that selection until the target runtime passes the same checks without it. [Native regression](tests/0.19.0/verify-native.mjs)

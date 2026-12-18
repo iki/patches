@@ -2,7 +2,7 @@
 
 Related packages: @tauri-apps/cli, bun. [History](HISTORY.md) · [Upstream references](UPSTREAM.md).
 
-On December 14, 2026, npm selected CLI 2.13.1. Both callback fixtures passed on Windows x64 with Bun 1.4.2 and 1.4.5. The catalog retains the adapter pending an identified upstream repair and unguarded acceptance in a packaged build. [Release](https://v2.tauri.app/release/) · [Verification](HISTORY.md#2026-12-14)
+On December 18, 2026, npm selected CLI 2.13.1. Both callback fixtures passed on Windows x64 with Bun 1.4.2 and 1.4.5. The catalog retains the adapter pending an identified upstream repair and unguarded acceptance in a packaged build. [Release](https://v2.tauri.app/release/) · [Verification](HISTORY.md#2026-12-18)
 
 ## tauri-native-lifetime
 

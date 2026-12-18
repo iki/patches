@@ -19,3 +19,7 @@ Oxfmt 0.81.0 still selects Tinypool 2.2.0. On Windows x64 the published package 
 ## 2026-12-14
 
 Oxfmt 0.82.0 resolves Tinypool 2.2.0. On Windows x64 with Bun 1.4.5 and 1.4.2 the stock fork omitted `windowsHide` and the existing patch set it to true. Both installations preserved piped stdio and the supplied environment, returned 42 for 41, reaped the worker and formatted stdin. GitHub now reports two failed runs on PR #146 with zero jobs listed. [Oxfmt manifest](https://registry.npmjs.org/oxfmt/0.82.0) · [Worker procedure](REGRESSION.md) · [Workflow results](UPSTREAM.md)
+
+## 2026-12-18
+
+[Oxfmt 0.83.0](https://registry.npmjs.org/oxfmt/0.83.0) replaced 0.82.0 and selected Tinypool 2.2.0 on Windows x64. The unmodified fork options omitted `windowsHide`. With the existing bundle the captured fork set it to true, retained piped stdio and the environment, and ran once. The real worker returned 42 and shut down, and the formatter produced the expected output under Bun 1.4.5 and 1.4.2. Retain the patch until the same checks pass with an unpatched published package. [PR #146](https://github.com/tinylibs/tinypool/pull/146)

@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed December 14, 2026. PR #115 is open and mergeable at `c343c9af6ff0377080b6d0bb09bc0ad6551d7dc2`. Maintainer edits are enabled. GitHub reports a failed CI run with zero jobs and no review threads. [PR #115](https://github.com/jamsinclair/jSquash/pull/115) · [CI run](https://github.com/jamsinclair/jSquash/actions/runs/38879100744)
+Reviewed December 18, 2026. PR #115 is open and mergeable at `c343c9af6ff0377080b6d0bb09bc0ad6551d7dc2`. Maintainer edits are enabled. GitHub reports a failed CI run with zero jobs and no review threads. [PR #115](https://github.com/jamsinclair/jSquash/pull/115) · [CI run](https://github.com/jamsinclair/jSquash/actions/runs/38879100744)
 
 - https://github.com/iki/jSquash/commit/c343c9af6ff0377080b6d0bb09bc0ad6551d7dc2
 - https://github.com/iki/jSquash/tree/codex/fix-avif-factory-types

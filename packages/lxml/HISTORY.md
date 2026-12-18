@@ -70,4 +70,19 @@ map and the WordprocessingML body. MarkItDown extracted the paragraph.
 Substituting only lxml 6.2.0 again produced an empty map, an unqualified
 body and Mammoth’s missing-body error. The fresh 38-wheel install passed
 `pip check` and converted all four document formats.
-[Document lock](../../environments/document-extraction-pypi/requirements.lock) · [Mammoth release](https://pypi.org/project/mammoth/1.13.1/)
+[December 14 lock](https://github.com/iki/patches/blob/c83f5679684757c3adf3a7ee83016a7745960e19/environments/document-extraction-pypi/requirements.lock) · [Mammoth release](https://pypi.org/project/mammoth/1.13.1/)
+
+## 2026-12-18
+
+Retested the [parser probe](README.md#lxml-docx-namespace) on Windows x86-64
+with CPython 3.14.11. The target received the declared namespace in all four
+cases on lxml 6.2.1. On 6.2.0 it received an empty map with neither namespace
+callback or with only `start_ns()`. It received the correct map with only
+`end_ns()` or with both callbacks. Both wheels preserved the expanded names
+of the element and its qualified attribute in all four cases.
+
+The refreshed 38-wheel environment passed `pip check` and converted DOCX,
+PDF, PPTX and XLSX. The DOCX body retained its namespace with 6.2.1. With
+only lxml changed to 6.2.0, Beautiful Soup 4.15.0 serialized an unqualified
+body and Mammoth 1.13.1 reported the missing body through MarkItDown 0.1.10.
+[Document lock](../../environments/document-extraction-pypi/requirements.lock) · [Upstream report](https://bugs.launchpad.net/lxml/+bug/2178248)

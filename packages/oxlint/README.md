@@ -2,7 +2,7 @@
 
 Related packages: oxlint, @oxlint/plugins. [History](HISTORY.md) · [Upstream references](UPSTREAM.md).
 
-On 2026-12-14 npm listed Oxlint and its matching plugins at 1.97.0. The hold covers the consuming project's unsuppressed type-aware lint and review checks. See the [package regression results](HISTORY.md). [Oxlint 1.97.0](https://registry.npmjs.org/oxlint/1.97.0) · [Matching plugins](https://registry.npmjs.org/@oxlint%2fplugins/1.97.0)
+On 2026-12-18 npm listed Oxlint and its matching plugins at 1.98.0. The hold covers the consuming project's unsuppressed type-aware lint and review checks. See the [package regression results](HISTORY.md). [Oxlint 1.98.0](https://registry.npmjs.org/oxlint/1.98.0) · [Matching plugins](https://registry.npmjs.org/@oxlint%2fplugins/1.98.0)
 
 ## Oxlint and matching plugins
 

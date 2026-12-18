@@ -21,3 +21,7 @@ A frozen Windows x64 installation paired Oxlint 1.96.0 and plugins 1.96.0 with o
 ## 2026-12-14
 
 Oxlint and its plugins at 1.97.0 passed the original type-aware fixture on Windows x64 with Bun 1.4.5 and oxlint-tsgolint 7.0.2009. The callback-local writes on lines 12 and 25 stayed clean and the render-scope write on line 36 produced the two intended diagnostics. The held 1.90.0 control also passed. The 1.97.0 release contains the separate memo-closure repair. Adoption still requires unsuppressed type-aware lint and normal review checks in the affected application. [Original issue](https://github.com/oxc-project/oxc/issues/28401) · [Release and ancestry](UPSTREAM.md)
+
+## 2026-12-18
+
+On Windows x64 with Bun 1.4.5, the pinned Oxlint and plugins 1.90.0 and the isolated [1.98.0 release](https://registry.npmjs.org/oxlint/1.98.0) each ran the unsuppressed type-aware reproduction with [oxlint-tsgolint 7.1.2000](https://registry.npmjs.org/oxlint-tsgolint/7.1.2000). Both left the callback-local writes on lines 12 and 25 clean and reported the two intended immutability errors on line 36. Keep 1.90.0 until the affected project passes its complete type-aware lint and review checks. [Upstream reproduction](https://github.com/oxc-project/oxc/issues/28401#issuecomment-7037430105)

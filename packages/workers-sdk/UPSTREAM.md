@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed December 14, 2026. Workers SDK #15717 is closed after #15846 merged with an explicit Bun rejection. Miniflare #16644 remains open. Its proposed bundler change #16645 closed unmerged. The upstream policy and maintainer review still apply. The runtime prerequisite and prior package fork branches resolve to their recorded commits. The 4.173.1 guard and resolver branches each start from `8ec5f3dd6ed1492198b961ce5ebe51b269fecb86`. Pete Bacon Darwin’s [Undici v8 change](https://github.com/cloudflare/workers-sdk/pull/17250) introduced the request-constructor check used by Miniflare. Bun’s open [installed-package proposal](https://github.com/oven-sh/bun/pull/50411) addresses [Miniflare routing](https://github.com/oven-sh/bun/issues/50395). Wrangler’s explicit guard and the global fetch check remain independent prerequisites. See the [package record](README.md) for the versioned distribution patch and local results.
+Reviewed December 18, 2026. Workers SDK #15717 is closed after #15846 merged with an explicit Bun rejection. Miniflare #16644 remains open. Its proposed bundler change #16645 closed unmerged. The upstream policy and maintainer review still apply. The runtime prerequisite and prior package fork branches resolve to their recorded commits. The 4.173.1 guard and resolver branches each start from `8ec5f3dd6ed1492198b961ce5ebe51b269fecb86`. Pete Bacon Darwin’s [Undici v8 change](https://github.com/cloudflare/workers-sdk/pull/17250) introduced the request-constructor check used by Miniflare. On December 16, robobun [closed the installed-package proposal](https://github.com/oven-sh/bun/pull/50411#issuecomment-7783903655) in favor of [alii’s built-in dispatcher proposal](https://github.com/oven-sh/bun/pull/50858). [Miniflare routing](https://github.com/oven-sh/bun/issues/50395) remains open. Wrangler’s explicit guard and the global fetch check remain independent prerequisites. See the [package record](README.md) for the versioned distribution patch and local results.
 
 - https://github.com/cloudflare/workers-sdk/issues/15717
 - https://github.com/cloudflare/workers-sdk/issues/15717#issuecomment-6451763734
@@ -56,3 +56,6 @@ Reviewed December 14, 2026. Workers SDK #15717 is closed after #15846 merged wit
 - https://github.com/iki/workers-sdk/tree/codex/bun-local-fetch-capability-4.173.1
 - https://github.com/iki/workers-sdk/commit/c4b7920bf128eb985ba2743b68c143c7908c3b8e
 - https://github.com/iki/workers-sdk/blob/c4b7920bf128eb985ba2743b68c143c7908c3b8e/downstream/VERIFIED-BUN-FETCH.md
+- https://github.com/cloudflare/workers-sdk/releases/tag/wrangler%404.176.0
+- https://github.com/cloudflare/workers-sdk/commit/c813f6802038f4d89d971f2dbeb2458b5db4f09f
+- https://github.com/cloudflare/workers-sdk/releases/tag/miniflare%405.20261216.0
