@@ -2,7 +2,7 @@
 
 Related packages: portless, bun. [History](HISTORY.md) · [Upstream references](UPSTREAM.md).
 
-On December 18, 2026, unpatched Portless 0.19.0 passed the generated-certificate regression on Bun 1.4.5 for Windows x64. Bun 1.4.2 failed the first nested hostname check. The installable bundles target 0.15.12 and 0.16.0 on Bun 1.4.2. [Published release](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) · [Verification](HISTORY.md#2026-12-18)
+On December 22, 2026, unpatched Portless 0.19.0 passed the generated-certificate regression on Bun 1.5.0 for Windows x64. Bun 1.4.2 failed the first nested hostname check. The installable bundles target 0.15.12 and 0.16.0 on Bun 1.4.2. [Published release](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) · [Verification](HISTORY.md#2026-12-22)
 
 ## portless-bun-tls
 
@@ -27,6 +27,6 @@ The next Windows release comparison appears below. For Bun 1.4.2, keep the exact
 
 ## Portless 0.19.0 on Windows x64
 
-The web profile selects unpatched 0.19.0 with Bun 1.4.5. Its published proxy and release `CertIssuer` served verified TLS for a nested name and a newly registered name. An unregistered name under the configured TLD completed a verified handshake and returned HTTP 404. The issuer rejected a name outside the configured TLDs. The registered route recovered after a certificate-selection error, reused the backend connection, and released it on close. [Fixture](tests/0.19.0/verify-native.mjs) · [Run instructions](HISTORY.md#2026-12-18)
+The web profile selects unpatched 0.19.0 with Bun 1.5.0. Its published proxy and release `CertIssuer` served verified TLS for a nested name and a newly registered name. An unregistered name under the configured TLD completed a verified handshake and returned HTTP 404. The issuer rejected a name outside the configured TLDs. The registered route recovered after a certificate-selection error, reused the backend connection, and released it on close. [Fixture](tests/0.19.0/verify-native.mjs) · [Run instructions](HISTORY.md#2026-12-22)
 
 Bun 1.4.2 still failed the first hostname check. The mobile profile retains 0.15.12 and its patch. Reassess the historical selectors when the consuming runtime meets the upstream minimum and the application verifies its own generated certificates, route changes and cleanup. Application acceptance, macOS arm64 and HTTP/2 requests remain unverified. [Upstream runtime requirement](https://github.com/vercel-labs/portless/blob/c67c4220f8e0442144f8f52470b79ed675e16d31/README.md)

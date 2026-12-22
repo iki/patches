@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed December 18, 2026. PR #77 remains merged. The fork branch points to its final reviewed head at `bcd3ada244140916e4fd95d91119a29e89d78029`. The earlier proposal and the release that resolved the defect are recorded in [package history](HISTORY.md#zstddec-types-export).
+Reviewed December 22, 2026. PR #77 remains merged. The fork branch points to its final reviewed head at `bcd3ada244140916e4fd95d91119a29e89d78029`. The earlier proposal and the release that resolved the defect are recorded in [package history](HISTORY.md#zstddec-types-export).
 
 - https://github.com/donmccurdy/zstddec-wasm
 - https://github.com/donmccurdy/zstddec-wasm/actions/runs/38879077443

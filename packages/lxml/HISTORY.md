@@ -85,4 +85,18 @@ The refreshed 38-wheel environment passed `pip check` and converted DOCX,
 PDF, PPTX and XLSX. The DOCX body retained its namespace with 6.2.1. With
 only lxml changed to 6.2.0, Beautiful Soup 4.15.0 serialized an unqualified
 body and Mammoth 1.13.1 reported the missing body through MarkItDown 0.1.10.
-[Document lock](../../environments/document-extraction-pypi/requirements.lock) · [Upstream report](https://bugs.launchpad.net/lxml/+bug/2178248)
+[December 18 lock](https://github.com/iki/patches/blob/3f2ec578c1e4e87115a125c54480ad2aa2f45397/environments/document-extraction-pypi/requirements.lock) · [Upstream report](https://bugs.launchpad.net/lxml/+bug/2178248)
+
+## 2026-12-22
+
+The Windows x86-64 [document lock](../../environments/document-extraction-pypi/requirements.lock)
+now selects [Soup Sieve 4.1.6](https://pypi.org/project/soupsieve/4.1.6/) and
+[pypdf 7.4.2](https://pypi.org/project/pypdf/7.4.2/). On CPython 3.14.11
+the 38-wheel install passed `pip check` and converted DOCX, PDF, PPTX and XLSX.
+With lxml 6.2.1, Beautiful Soup 4.15.0 preserved the WordprocessingML body
+and MarkItDown 0.1.10 extracted the paragraph. Substituting 6.2.0 reproduced
+the missing namespace and Mammoth 1.13.1’s missing-body error.
+
+The [parser probe](README.md#lxml-docx-namespace) passed on 6.2.1 with every
+combination of `start_ns()` and `end_ns()`. The 6.2.0 control lost the
+namespace map in both cases without `end_ns()`. The 6.1.3 hold stays retired.

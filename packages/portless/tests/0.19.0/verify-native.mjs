@@ -9,7 +9,7 @@ import { setTimeout as wait } from "node:timers/promises";
 import { pathToFileURL } from "node:url";
 
 const runtime = process.versions.bun;
-assert.ok(["1.4.2", "1.4.5"].includes(runtime), "Run with Bun 1.4.2 or 1.4.5");
+assert.ok(["1.4.2", "1.4.5", "1.5.0"].includes(runtime), "Run with Bun 1.4.2, 1.4.5 or 1.5.0");
 assert.equal(process.argv.length, 4, "Pass the unpatched npm package and Portless release source directories");
 const packageRoot = resolve(process.argv[2]);
 const releaseRoot = resolve(process.argv[3]);

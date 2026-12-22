@@ -31,3 +31,7 @@ With CLI 2.13.1 on Windows x64, Bun 1.4.5 and 1.4.2 each completed 160 unguarded
 ## 2026-12-18
 
 Both Windows x64 CLI 2.13.1 callback fixtures passed all 160 launches, rejection and cleanup on each of Bun 1.4.5 and 1.4.2. The scoped retention adapter still awaits an identified upstream repair and unguarded acceptance in a packaged build. [Fixture](tests/2.13.1/native-callbacks.test.mjs)
+
+## 2026-12-22
+
+Both Windows x64 CLI 2.13.1 callback fixtures passed all 160 launches, rejection and cleanup under each of Bun 1.5.0 and 1.4.2. The scoped retention adapter still awaits an identified upstream repair and unguarded acceptance in a packaged build. [Unguarded test](tests/2.13.1/native-callbacks.test.mjs)

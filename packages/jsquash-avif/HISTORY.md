@@ -27,3 +27,7 @@ AVIF 2.1.1 still failed the strict encoder import on Windows x64. The adapter ac
 ## 2026-12-18
 
 The published 2.1.1 encoder still failed strict checking of its direct import. The existing declaration adapter passed, and the WASM fixture encoded and decoded the raster on Bun 1.4.5 for Windows x64. [PR #115](https://github.com/jamsinclair/jSquash/pull/115) remained mergeable. Its failed workflow listed no jobs. Keep the declaration until the released package passes both checks without it.
+
+## 2026-12-22
+
+On Windows x64 with Bun 1.5.0, strict checking of the 2.1.1 encoder import failed on the missing Emscripten namespace. The mapped declaration accepted bytes and rejected a filename. The WASM round trip produced identical encodings from Uint8Array and ArrayBuffer inputs and decoded both to 8 × 8 pixels. Keep the declaration until both checks pass on a published release without it. [PR #115](https://github.com/jamsinclair/jSquash/pull/115) remained mergeable.

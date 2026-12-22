@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed December 18, 2026. Tauri #14472 concerns Android initialization and #16366 concerns a native addon crash on Node 26. Both remain open. The recorded Bun callback-lifetime adapter is published at its original fork head. [Issue #14472](https://github.com/tauri-apps/tauri/issues/14472) · [Issue #16366](https://github.com/tauri-apps/tauri/issues/16366) · [Adapter](https://github.com/iki/tauri/commit/4cfdc3bbcfc4c32d5998f22281db0a628e0261c3)
+Reviewed December 22, 2026. Tauri #14472 concerns Android initialization and #16366 concerns a native addon crash on Node 26. Both remain open. The recorded Bun callback-lifetime adapter is published at its original fork head. [Issue #14472](https://github.com/tauri-apps/tauri/issues/14472) · [Issue #16366](https://github.com/tauri-apps/tauri/issues/16366) · [Adapter](https://github.com/iki/tauri/commit/4cfdc3bbcfc4c32d5998f22281db0a628e0261c3)
 
 - https://github.com/iki/tauri/blob/4cfdc3bbcfc4c32d5998f22281db0a628e0261c3/downstream/NATIVE-LIFETIME.md
 - https://github.com/iki/tauri/commit/4cfdc3bbcfc4c32d5998f22281db0a628e0261c3

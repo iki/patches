@@ -47,3 +47,7 @@ With Bun 1.4.2 the first nested name failed with `ERR_TLS_CERT_ALTNAME_INVALID`.
 ## 2026-12-18
 
 Unmodified [0.19.0](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) again passed the generated-certificate hostname matrix on Bun 1.4.5 for Windows x64 and failed with `ERR_TLS_CERT_ALTNAME_INVALID` on Bun 1.4.2. The mobile 0.15.12 control still needed its existing bundle. Keep that selection until the target runtime passes the same checks without it. [Native regression](tests/0.19.0/verify-native.mjs)
+
+## 2026-12-22
+
+Unmodified [0.19.0](https://github.com/vercel-labs/portless/releases/tag/v0.19.0) passed generated-certificate verification, retry, backend reuse and cleanup under Bun 1.5.0 on Windows x64. Bun 1.4.2 failed the nested hostname with `ERR_TLS_CERT_ALTNAME_INVALID`. The mobile 0.15.12 control still needed its bundle. Keep the historical selection until that runtime passes unpatched. [Native test](tests/0.19.0/verify-native.mjs)

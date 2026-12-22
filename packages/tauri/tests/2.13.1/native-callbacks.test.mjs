@@ -17,7 +17,7 @@ const invoke = [
 ].join("\n");
 
 await test("unguarded native completion settles the JavaScript promise before Bun exits", async () => {
-  assert.ok(["1.4.2", "1.4.5"].includes(process.versions.bun));
+  assert.ok(["1.4.2", "1.4.5", "1.5.0"].includes(process.versions.bun));
   assert.equal(require("@tauri-apps/cli/package.json").version, "2.13.1");
   const directory = await mkdtemp(join(tmpdir(), "tauri-callback-"));
   function run(output) {

@@ -25,3 +25,9 @@ Oxlint and its plugins at 1.97.0 passed the original type-aware fixture on Windo
 ## 2026-12-18
 
 On Windows x64 with Bun 1.4.5, the pinned Oxlint and plugins 1.90.0 and the isolated [1.98.0 release](https://registry.npmjs.org/oxlint/1.98.0) each ran the unsuppressed type-aware reproduction with [oxlint-tsgolint 7.1.2000](https://registry.npmjs.org/oxlint-tsgolint/7.1.2000). Both left the callback-local writes on lines 12 and 25 clean and reported the two intended immutability errors on line 36. Keep 1.90.0 until the affected project passes its complete type-aware lint and review checks. [Upstream reproduction](https://github.com/oxc-project/oxc/issues/28401#issuecomment-7037430105)
+
+## 2026-12-22
+
+With Bun 1.5.0 on Windows x64, the held 1.90.0 pair and isolated [Oxlint 1.99.0](https://registry.npmjs.org/oxlint/1.99.0) with matching plugins each ran the unsuppressed type-aware fixture using oxlint-tsgolint 7.1.2000. Both left callback-local writes on lines 12 and 25 clean. The two intended immutability diagnostics pointed to line 36. Keep 1.90.0 until the affected project passes its complete type-aware lint and review checks. [Original reproduction](https://github.com/oxc-project/oxc/issues/28401#issuecomment-7037430105)
+
+The same fixture on Bun 1.5.0 with Oxlint and plugins 1.91.0 and oxlint-tsgolint 7.0.2005 reproduced both false positives on lines 12 and 25 alongside the two intended diagnostics on line 36.

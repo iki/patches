@@ -19,3 +19,7 @@ Aube 2.11.3 rejected npm’s latest color-space 3.6.0 with `ERR_AUBE_TRUST_DOWNG
 ## 2026-12-18
 
 A fresh [Aube 2.12.1](https://github.com/aubepkg/aube/releases/tag/v2.12.1) solve with lifecycle scripts disabled rejected [color-space 3.6.0](https://registry.npmjs.org/color-space/3.6.0) with `ERR_AUBE_TRUST_DOWNGRADE`. Both frozen workspaces installed 3.5.0. Keep the web pin until the default provenance policy accepts a newer release and the workspace passes a fresh solve and frozen install.
+
+## 2026-12-22
+
+A fresh solve under [Aube 2.13.0](https://github.com/aubepkg/aube/releases/tag/v2.13.0) rejected [3.6.0](https://registry.npmjs.org/color-space/3.6.0) with `ERR_AUBE_TRUST_DOWNGRADE`. The unmodified default policy accepted 3.5.0 in both frozen installs on Windows x64. Keep that pin until a newer version passes both the default trust check and the complete workspace install.
