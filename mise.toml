@@ -3,10 +3,10 @@ min_version = "2026.10.7"
 
 [tools]
 ## Tools.Runtimes
-bun = "1.4.5"
+bun = "1.5.0"
 
 ## Tools.Packages
-aube = "2.12.1"
+aube = "2.13.0"
 
 [settings]
 auto_install = false

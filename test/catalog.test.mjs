@@ -30,8 +30,8 @@ test("published catalog validates local provenance, exact artifacts, series and 
   assert.equal(result.ok,true);
   assert.ok(result.dependencyEntries > 0);
   assert.equal(result.fixes,8);
-  assert.equal(result.packageSeries,9);
-  assert.equal(result.artifacts,90);
+  assert.equal(result.packageSeries,10);
+  assert.equal(result.artifacts,93);
 });
 test("rejects corrupt imported bytes", () => fixture(async (directory) => {
   await writeFile(join(directory,"patches/tinypool@2.2.0.patch"),"corrupt\n");
