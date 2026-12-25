@@ -2,7 +2,7 @@
 
 Related packages: tinypool, oxfmt. [History](HISTORY.md) · [Upstream references](UPSTREAM.md).
 
-On December 22, 2026, Tinypool 2.2.0 remained the latest release. Oxfmt 0.84.0 selects that exact version. The Windows worker and formatting regressions passed with the existing bundle. [Tinypool release](https://registry.npmjs.org/tinypool/2.2.0) · [Oxfmt dependencies](https://registry.npmjs.org/oxfmt/0.84.0) · [Test results](HISTORY.md#2026-12-22)
+On December 25, 2026, Tinypool 2.2.0 remained the latest release. Oxfmt 0.84.0 selects that exact version. The Windows worker and formatting regressions passed with the existing bundle. [Tinypool release](https://registry.npmjs.org/tinypool/2.2.0) · [Oxfmt dependencies](https://registry.npmjs.org/oxfmt/0.84.0) · [Previous run](HISTORY.md#2026-12-22)
 
 ## Process workers
 

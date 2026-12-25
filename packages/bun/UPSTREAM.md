@@ -1,6 +1,6 @@
 # Upstream and fork references
 
-Reviewed December 22, 2026. Bun #36098 and #42084 closed as duplicates. The resolution request #17799 and shim issues #38840, #39247 and #48972 remain open. PR #27338 remains open. PRs #36102, #38855 and #39250 closed unmerged as stale. Conflicts blocked the `connect.lookup` proposal on December 1 and the dispatcher proposal on December 4. The 2024 discussion #14859 is closed and answered. [Closure of #38855](https://github.com/oven-sh/bun/pull/38855#issuecomment-7303191615) · [Closure of #39250](https://github.com/oven-sh/bun/pull/39250#issuecomment-7420812011)
+Reviewed December 25, 2026. Bun #36098 and #42084 closed as duplicates. The resolution request #17799 and shim issues #38840, #39247 and #48972 remain open. PR #27338 remains open. PRs #36102, #38855 and #39250 closed unmerged as stale. Conflicts blocked the `connect.lookup` proposal on December 1 and the dispatcher proposal on December 4. The 2024 discussion #14859 is closed and answered. [Closure of #38855](https://github.com/oven-sh/bun/pull/38855#issuecomment-7303191615) · [Closure of #39250](https://github.com/oven-sh/bun/pull/39250#issuecomment-7420812011)
 
 Jarred Sumner removed the Undici dispatcher implementation before merging the HTTP consolidation on December 4. At the merge commit, the shim still delegates fetch to `Bun.fetch` and defines empty `Dispatcher` and `Agent` classes. [PR #46528](https://github.com/oven-sh/bun/pull/46528) · [Fetch binding](https://github.com/oven-sh/bun/blob/062de205ce8d7295465bb47633d6ee0c28aaf318/src/js/thirdparty/undici.ts#L9) · [Dispatcher classes](https://github.com/oven-sh/bun/blob/062de205ce8d7295465bb47633d6ee0c28aaf318/src/js/thirdparty/undici.ts#L313-L317)
 
@@ -11,6 +11,8 @@ Jarred Sumner removed the Undici dispatcher implementation before merging the HT
 PR #50858 is on hold. It implements dispatchers in the built-in module and tests `Pool`, `Dispatcher1Wrapper`, `MockAgent` and global fetch. Installed-package resolution remains a separate check. [Dispatcher tests](https://github.com/oven-sh/bun/blob/b5dd18362cd71b196ff07c843d44715e861ee45c/test/js/first_party/undici/undici.test.ts#L1032-L1054) · [Global fetch tests](https://github.com/oven-sh/bun/blob/b5dd18362cd71b196ff07c843d44715e861ee45c/test/js/web/fetch/fetch-dispatcher.test.ts#L638-L650)
 
 [dylan-conway’s PR #50951](https://github.com/oven-sh/bun/pull/50951) handles DNS lookup and proxy routing. Its [tests for custom dispatchers](https://github.com/oven-sh/bun/blob/5e3b139ab60868d5baca706614b476e2203fd8d5/test/js/first_party/undici/undici.test.ts#L2021-L2046) expect a warning when Bun ignores `dispatch()`. The [package regression](README.md) requires the dispatcher to handle the request.
+
+On December 25, thescientist13 reported the [missing Pool methods with Miniflare on Bun 1.5.0](https://github.com/oven-sh/bun/issues/39247#issuecomment-8057792254) and the [ignored dispatcher affecting `connect.lookup`](https://github.com/oven-sh/bun/issues/38840#issuecomment-8057780948) on the same release. Test custom dispatch and connection lookup independently.
 
 - https://github.com/cloudflare/workers-sdk/issues/15717
 - https://github.com/cloudflare/workers-sdk/issues/15717#issuecomment-6451763734

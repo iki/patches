@@ -39,3 +39,7 @@ Bun 1.4.5 on Windows x64 still exposed an incomplete bare Pool and native fetch 
 [Bun 1.5.0](https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0) on Windows x64 still exposed an incomplete bare Pool and native fetch contacted the loopback origin despite the supplied dispatcher. The existing resolver followed Wrangler 4.176.2 to Miniflare 5.20261217.1 and used its Undici 8.13.1. The [constructor test](../workers-sdk/tests/4.176.2/bun-undici-resolution.test.mjs) distinguished a Request built by 8.14.1 from the transport’s Request and verified the dispatcher and mock response. Pool and scoped fetch checks passed. The mobile profile passed using the original resolver under Bun 1.4.2.
 
 [PR #50858](https://github.com/oven-sh/bun/pull/50858) remained on hold. Retest installed-package resolution and native dispatcher handling independently on the next release.
+
+## 2026-12-25
+
+With [Wrangler 4.177.0](../workers-sdk/HISTORY.md#2026-12-25) on Windows x64, the [request test](../workers-sdk/tests/4.177.0/bun-undici-resolution.test.mjs) confirmed that Miniflare 5.20261217.1 reads the dispatcher from its own Undici 8.13.1 Request. The direct 8.14.1 constructor is distinct. The 4.173.1 resolver passed in both frozen installations on Bun 1.5.0. Keep resolution and global fetch as separate prerequisites until native dispatch and the local Worker both pass without them.

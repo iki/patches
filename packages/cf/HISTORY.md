@@ -33,3 +33,7 @@ With cf 1.1.0, both the project and the CLI resolved [Config 1.3.0](https://regi
 ## 2026-12-22
 
 [cf 1.3.0](https://github.com/cloudflare/cf/releases/tag/cf%401.3.0) replaced 1.1.0. The CLI and web project both resolved [Config 1.3.1](https://registry.npmjs.org/@cloudflare%2fconfig/1.3.1) and [Build Output Utils 1.0.5](https://registry.npmjs.org/@cloudflare%2fbuild-output-utils/1.0.5), replacing 1.3.0 and 1.0.4. Bun 1.5.0 on Windows x64 exposed no `node:module` registerHooks function. Both native loader paths still rejected object and function configs. The existing v1 adapter passed the Worker, asset and config controls. The mobile beta.27 fixture passed with v0 on Bun 1.4.2. Retest both config forms and the CLI reader before removing the helper. [Loader issue](https://github.com/cloudflare/cf/issues/252)
+
+## 2026-12-25
+
+[cf 1.4.0](https://github.com/cloudflare/cf/releases/tag/cf%401.4.0) replaced 1.3.0. Both the CLI and the web profile selected Config 1.3.1 and Build Output Utils 1.0.5. On Windows x64 with Bun 1.5.0, both copies of the native loader rejected object and function configs. The existing [v1 helper](adapters/1.0.0-rc.2/bun-prebuilt.mjs) passed the Worker, asset and config checks. The beta.27 control still passed with v0 on Bun 1.4.2. Retest both native forms and the CLI reader before removing the helper. [Loader issue](https://github.com/cloudflare/cf/issues/252)

@@ -17,3 +17,9 @@ The integrity-verified 0.3.4 npm tarball names `./dist/zstddec.d.mts` in its roo
 ## 2026-11-28
 
 npm still lists 0.3.4 as latest. The fork branch resolves to the final reviewed commit `bcd3ada244140916e4fd95d91119a29e89d78029`, which incorporated the maintainer's request to drop the built-file test. Earlier proposal `ece4515` remains available separately. Version 0.3.4 retains the verified retirement recorded above. [npm dist-tags](https://registry.npmjs.org/-/package/zstddec/dist-tags) · [Final fork commit](https://github.com/iki/zstddec-wasm/commit/bcd3ada244140916e4fd95d91119a29e89d78029) · [Earlier proposal](https://github.com/iki/zstddec-wasm/commit/ece451503f1da5ba5cca020cbb63eb817d630aac)
+
+## 2026-12-25
+
+The frozen Windows x64 installation of [zstddec 0.3.4](https://registry.npmjs.org/zstddec/0.3.4) supplied both `dist/zstddec.d.mts` and `dist/zstddec-stream.d.mts`. TypeScript native-preview 7.0.0-dev.20260707.2 resolved `zstddec` and `zstddec/stream` under strict NodeNext checking. It accepted byte arrays and rejected a string passed to `decode` with TS2345.
+
+Zstandard 1.6.0 compressed 131,072 bytes of repeated text. Under Bun 1.5.0 the standard WebAssembly decoder restored the input exactly. The streaming decoder also restored it after splitting the compressed frame at byte seven. The [types export fix](#zstddec-types-export) remains retired.
