@@ -3,8 +3,8 @@
   "repository": "https://github.com/iki/patches",
   "migration": "migration.json",
   "observation": {
-    "recordedDate": "2026-12-22",
-    "basis": "Reviewed linked issues, pull requests, comments and fork branches on December 22, 2026. Package histories record the Windows regressions, active holds and remaining acceptance checks.",
+    "recordedDate": "2026-12-25",
+    "basis": "Reviewed linked issues, pull requests, comments and fork branches on December 25, 2026. Package histories record the Windows regressions, active holds and remaining acceptance checks.",
     "sources": [
       {
         "repository": "https://github.com/donmccurdy/zstddec-wasm",
@@ -89,6 +89,10 @@
       {
         "repository": "https://github.com/iki/patches",
         "revision": "412948d523e12835aecf56a2067fd0c70b183413"
+      },
+      {
+        "repository": "https://github.com/iki/patches",
+        "revision": "ec044fc3dbb8255b5a7707cc29950c5fcc659cbe"
       }
     ]
   },
@@ -155,7 +159,8 @@
             "4.171.0",
             "4.173.1",
             "4.176.0",
-            "4.176.2"
+            "4.176.2",
+            "4.177.0"
           ]
         },
         {
@@ -209,7 +214,9 @@
         "patches/wrangler/4.176.0/verified-bun-fetch.patch",
         "patches/wrangler@4.176.0.patch",
         "patches/wrangler/4.176.2/verified-bun-fetch.patch",
-        "patches/wrangler@4.176.2.patch"
+        "patches/wrangler@4.176.2.patch",
+        "patches/wrangler/4.177.0/verified-bun-fetch.patch",
+        "patches/wrangler@4.177.0.patch"
       ],
       "upstream": {
         "repository": "https://github.com/cloudflare/workers-sdk",
@@ -228,7 +235,7 @@
         "packages/workers-sdk/adapters/wrangler-local.test.mjs"
       ],
       "removal": "The unpatched pinned Wrangler/Miniflare route works under Bun with dispatchers and retains safe rejection after fetch replacement; assess the independent Undici adapters separately.",
-      "limitations": "Requires both independent Undici adapters. Wrangler 4.173.1, 4.176.0 and 4.176.2 use the 4.173.1 resolver to preserve Miniflare’s request dispatcher. Scope both preloads to the tooling subprocess. The signed 4.173.1 guard diff applies to the 4.176.2 sources. Use the exact versioned catalog bundle for the compiled package. Worker and D1 integration remains application-owned."
+      "limitations": "Requires both independent Undici adapters. Wrangler 4.173.1, 4.176.0, 4.176.2 and 4.177.0 use the 4.173.1 resolver to preserve Miniflare’s request dispatcher. Scope both preloads to the tooling subprocess. The signed 4.173.1 guard diff applies to the 4.177.0 sources. Use the exact versioned catalog bundle for the compiled package. Worker and D1 integration remains application-owned."
     },
     {
       "id": "bun-undici-resolution",
@@ -253,7 +260,8 @@
             "4.171.0",
             "4.173.1",
             "4.176.0",
-            "4.176.2"
+            "4.176.2",
+            "4.177.0"
           ]
         }
       ],
@@ -271,7 +279,8 @@
         "packages/workers-sdk/adapters/4.173.1/bun-undici-resolution.mjs",
         "packages/workers-sdk/adapters/4.173.1/bun-undici-resolution.test.mjs",
         "packages/workers-sdk/tests/4.176.0/bun-undici-resolution.test.mjs",
-        "packages/workers-sdk/tests/4.176.2/bun-undici-resolution.test.mjs"
+        "packages/workers-sdk/tests/4.176.2/bun-undici-resolution.test.mjs",
+        "packages/workers-sdk/tests/4.177.0/bun-undici-resolution.test.mjs"
       ],
       "upstream": {
         "repository": "https://github.com/oven-sh/bun",
@@ -290,10 +299,11 @@
         "packages/workers-sdk/adapters/bun-undici-resolution.test.mjs",
         "packages/workers-sdk/adapters/4.173.1/bun-undici-resolution.test.mjs",
         "packages/workers-sdk/tests/4.176.0/bun-undici-resolution.test.mjs",
-        "packages/workers-sdk/tests/4.176.2/bun-undici-resolution.test.mjs"
+        "packages/workers-sdk/tests/4.176.2/bun-undici-resolution.test.mjs",
+        "packages/workers-sdk/tests/4.177.0/bun-undici-resolution.test.mjs"
       ],
       "removal": "Pinned Bun resolves installed Undici and Worker startup, requests, reconfiguration and disposal pass without the shim assignment.",
-      "limitations": "For Wrangler 4.173.1, 4.176.0 and 4.176.2, stage the shared 4.173.1 resolver as bun-undici-resolution.mjs beside the fetch preload. It follows Wrangler to Miniflare’s own Undici 8.13.1. A separate direct 8.14.1 installs a different Request constructor. Earlier fixtures use the project-level resolver. This adapter does not replace global fetch."
+      "limitations": "For Wrangler 4.173.1, 4.176.0, 4.176.2 and 4.177.0, stage the shared 4.173.1 resolver as bun-undici-resolution.mjs beside the fetch preload. It follows Wrangler to Miniflare’s own Undici 8.13.1. A separate direct 8.14.1 installs a different Request constructor. Earlier fixtures use the project-level resolver. This adapter does not replace global fetch."
     },
     {
       "id": "bun-undici-fetch",
@@ -318,7 +328,8 @@
             "4.171.0",
             "4.173.1",
             "4.176.0",
-            "4.176.2"
+            "4.176.2",
+            "4.177.0"
           ]
         }
       ],
@@ -367,7 +378,8 @@
             "1.0.0-rc.6",
             "1.0.0-rc.7",
             "1.1.0",
-            "1.3.0"
+            "1.3.0",
+            "1.4.0"
           ]
         },
         {
@@ -426,7 +438,7 @@
         "packages/cf/adapters/1.0.0-rc.2/bun-prebuilt.test.mjs"
       ],
       "removal": "Pinned upstream supports validated object/function configs, modes, Windows file URLs/spaces and upward search under Bun. Retain the supported prebuilt interface independently if useful.",
-      "limitations": "The v1 helper covers explicit object/function configs, one compiled Worker and assets. With cf 1.3.0, the direct and CLI copies use Config 1.3.1 and Build Output Utils 1.0.5. The beta.27 variant writes v0. Native module-hook loading remains declined. Package history records earlier release candidates."
+      "limitations": "The v1 helper covers explicit object/function configs, one compiled Worker and assets. With cf 1.4.0, the direct and CLI copies use Config 1.3.1 and Build Output Utils 1.0.5. The beta.27 variant writes v0. Native module-hook loading remains declined. Package history records earlier release candidates."
     },
     {
       "id": "tauri-native-lifetime",
@@ -587,6 +599,16 @@
         {
           "id": "portless-bun-tls",
           "path": "patches/portless/0.15.12/bun-tls-contexts.patch"
+        }
+      ]
+    },
+    {
+      "selector": "wrangler@4.177.0",
+      "bundle": "patches/wrangler@4.177.0.patch",
+      "parts": [
+        {
+          "id": "wrangler-verified-bun-fetch",
+          "path": "patches/wrangler/4.177.0/verified-bun-fetch.patch"
         }
       ]
     },

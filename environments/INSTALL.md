@@ -51,7 +51,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Patched lock resolution failed.' }
 & $bunExe environments/install.mjs setup
 ```
 
-Web selects pristine Portless 0.19.0 with Bun 1.5.0. Mobile retains the 0.15.12 selector for its Bun 1.4.2 baseline. Select the matching Wrangler bundle in each patched profile and the Tinypool 2.2.0 bundle for formatter tests. The retained Portless 0.16.0 and Wrangler 4.165.0, 4.169.0, 4.171.0, 4.173.1 and 4.176.0 bundles require separate pristine installations at those versions. Register only selectors with a direct edge in the workspace under test.
+Web selects pristine Portless 0.19.0 with Bun 1.5.0. Mobile retains the 0.15.12 selector for its Bun 1.4.2 baseline. Select the matching Wrangler bundle in each patched profile and the Tinypool 2.2.0 bundle for formatter tests. The retained Portless 0.16.0 and Wrangler 4.165.0, 4.169.0, 4.171.0, 4.173.1, 4.176.0 and 4.176.2 bundles require separate pristine installations at those versions. Register only selectors with a direct edge in the workspace under test.
 
 | Exact selector | Registered bundle |
 | --- | --- |
@@ -65,5 +65,6 @@ Web selects pristine Portless 0.19.0 with Bun 1.5.0. Mobile retains the 0.15.12 
 | `wrangler@4.173.1` | `patches/wrangler@4.173.1.patch` |
 | `wrangler@4.176.0` | `patches/wrangler@4.176.0.patch` |
 | `wrangler@4.176.2` | `patches/wrangler@4.176.2.patch` |
+| `wrangler@4.177.0` | `patches/wrangler@4.177.0.patch` |
 
 The solve copies each selected bundle after checking its canonical registration and migration SHA-256. Aube generates the root lock and patch hashes. The command verifies each selected direct edge, its snapshot and the fresh `node_modules/.aube-applied-patches.json` marker. Compare the same package regressions on the pristine and patched installations. Native, browser and upstream behavior require their respective tests.

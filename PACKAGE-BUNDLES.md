@@ -1,6 +1,6 @@
 # Check package bundles locally
 
-Install the dependency labs and supply pristine Portless 0.16.0 and Wrangler 4.165.0, 4.169.0, 4.171.0, 4.173.1 and 4.176.0 from the earlier web profiles, as shown below. Run the check from the Patches root. The command verifies the catalog, discovers each registered
+Install the dependency labs and supply pristine Portless 0.16.0 and Wrangler 4.165.0, 4.169.0, 4.171.0, 4.173.1, 4.176.0 and 4.176.2 from the earlier web profiles, as shown below. Run the check from the Patches root. The command verifies the catalog, discovers each registered
 Aube selector, and checks its ordered installable bundle against matching local
 package installations in `.cache/dependency-labs`. Automatic discovery resolves
 symlinks within the generated labs or the project's physical `node_modules` tree.
@@ -13,7 +13,7 @@ copies of that exact package/version. Explicit sources replace lab discovery
 for that selector only. All other registered selectors are still checked.
 
 ```text
-bun app/check-package-bundles.mjs --source portless@0.16.0 <unpacked-portless-0.16.0-directory> --source wrangler@4.165.0 <unpacked-wrangler-4.165.0-directory> --source wrangler@4.169.0 <unpacked-wrangler-4.169.0-directory> --source wrangler@4.171.0 <unpacked-wrangler-4.171.0-directory> --source wrangler@4.173.1 <unpacked-wrangler-4.173.1-directory> --source wrangler@4.176.0 <unpacked-wrangler-4.176.0-directory>
+bun app/check-package-bundles.mjs --source portless@0.16.0 <unpacked-portless-0.16.0-directory> --source wrangler@4.165.0 <unpacked-wrangler-4.165.0-directory> --source wrangler@4.169.0 <unpacked-wrangler-4.169.0-directory> --source wrangler@4.171.0 <unpacked-wrangler-4.171.0-directory> --source wrangler@4.173.1 <unpacked-wrangler-4.173.1-directory> --source wrangler@4.176.0 <unpacked-wrangler-4.176.0-directory> --source wrangler@4.176.2 <unpacked-wrangler-4.176.2-directory>
 bun test/check-package-bundles.mjs
 ```
 

@@ -19,19 +19,19 @@ The catalog gate verifies registered artifacts and provenance. Run the package r
 
 ## Upstream fixtures and procedures
 
-The web profile installs Wrangler 4.176.2, Miniflare 5.20261217.1 and Undici
+The web profile installs Wrangler 4.177.0, Miniflare 5.20261217.1 and Undici
 8.14.1. Copy the [shared resolver](../packages/workers-sdk/adapters/4.173.1/bun-undici-resolution.mjs)
 beside the dispatcher and verified-fetch modules as `bun-undici-resolution.mjs`.
-Stage the [4.176.2 test](../packages/workers-sdk/tests/4.176.2/bun-undici-resolution.test.mjs)
+Stage the [4.177.0 test](../packages/workers-sdk/tests/4.177.0/bun-undici-resolution.test.mjs)
 and its imported resolver under the installed project, preserving the relative
-`tests/4.176.2` and `adapters/4.173.1` paths. Run it from that project with
+`tests/4.177.0` and `adapters/4.173.1` paths. Run it from that project with
 Bun 1.5.0 to check Miniflare’s own 8.13.1 constructor and dispatcher against
 the separate project copy. Run the local harness with the pristine package
-and again with the 4.176.2 bundle. Require HTTP 503 before the patch and
+and again with the 4.177.0 bundle. Require HTTP 503 before the patch and
 HTTP 200 plus both direct routes, rejection controls and shutdown afterwards.
 The mobile fixture uses the original resolver with Wrangler 4.158.0.
 
-For cf 1.3.0 with Config 1.3.1 and Build Output Utils 1.0.5 resolved both directly and by the CLI, stage [the v1 writer and its test](../packages/cf/adapters/1.0.0-rc.2/)
+For cf 1.4.0 with Config 1.3.1 and Build Output Utils 1.0.5 resolved both directly and by the CLI, stage [the v1 writer and its test](../packages/cf/adapters/1.0.0-rc.2/)
 under the installed web profile. Run `bun test ./regression-fixtures/packages/cf/adapters/1.0.0-rc.2/bun-prebuilt.test.mjs`.
 The historical cf fixture checks the v0 output layout. For Tauri CLI 2.13.1
 stage the guarded fixture and the [unguarded native callback test](../packages/tauri/tests/2.13.1/native-callbacks.test.mjs). Run each in a separate Bun process and check completion, rejection and cleanup. [Verified results](../packages/tauri/HISTORY.md)

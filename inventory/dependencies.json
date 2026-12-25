@@ -1,6 +1,6 @@
 {
   "format": "dependency-tool-inventory-v1",
-  "observedOn": "2026-12-22",
+  "observedOn": "2026-12-25",
   "defaultTarget": "latest",
   "profiles": [
     {
@@ -185,6 +185,18 @@
         {
           "kind": "patch-catalog",
           "sha256": "3a7ac766c197d33c552702732d527988c7dd74df9daf5dd5e327753cda31f133"
+        },
+        {
+          "kind": "js-lock",
+          "sha256": "f9bd13eaec7440f021e572f957873197e973d704087491acabc5c2d988c2c531"
+        },
+        {
+          "kind": "patch-catalog",
+          "sha256": "fa8ac2e23c0aa0888ed75d4404a0b46a6fa1acfa9f3910fe2a1d615b2272c877"
+        },
+        {
+          "kind": "patch-catalog",
+          "sha256": "e8cdb80afd00591a7d11e6aca2b421ea3717bffdfca54dbc8eb88dc9a8e6a6bd"
         }
       ]
     },
@@ -331,6 +343,18 @@
         {
           "kind": "python-lock",
           "sha256": "e9f090c80dec5c6555ebdd8523126f0611694f37204d333f5709ff5eb40fc6fe"
+        },
+        {
+          "kind": "runtime-config",
+          "sha256": "04216080fd2aefebad3cc358a2450d7a6129c80ad719d1ba2b7cfbc8117e729b"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "ae115e4e0b0e1e1974140aa7eb542c4d2b27557cfc789be9d918c5cde35a32a0"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "380807785e0ac288bf24b43227a0f4d441786aa20a7c4d156bf1a33cee4d3247"
         }
       ]
     },
@@ -432,6 +456,18 @@
         {
           "kind": "runtime-config",
           "sha256": "f0c99db2e843ef6bafac6ff9fd156c7d0b648876103c5a6054d1b7405d54d64b"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "feb7862fd769c3b914cc68e31e3730e7c24c84a1aa507076ac6244d9a1ad2138"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "a8d3ce7d6653c832978dc4c1607d9a97f50b2506f3f84a60864f589bb626c363"
+        },
+        {
+          "kind": "runtime-config",
+          "sha256": "c528da3e81bb10558112db8e2e9250529f02e4732ac42bbbb03a3a2b2620ec5a"
         }
       ]
     },
@@ -501,6 +537,18 @@
         {
           "kind": "python-lock",
           "sha256": "388810372a92bdd421d74e9fa0565425753b43d9c80b8663829f641fb290864c"
+        },
+        {
+          "kind": "runtime-config",
+          "sha256": "897e2463e5549a20cafc188d146b914c87a84f4928c67fe4fc9356a360eb1286"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "956b0707a2978898a7df3ee2eb4e1bed4037985369aaa7d6606a342451b3faa0"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "2df9d6454f2411e9969d0fd8043eb821231275ff5c7464cac6223ef2c5b4189b"
         }
       ]
     },
@@ -611,6 +659,10 @@
         {
           "kind": "runtime-config",
           "sha256": "f0c99db2e843ef6bafac6ff9fd156c7d0b648876103c5a6054d1b7405d54d64b"
+        },
+        {
+          "kind": "runtime-config",
+          "sha256": "c528da3e81bb10558112db8e2e9250529f02e4732ac42bbbb03a3a2b2620ec5a"
         }
       ]
     },
@@ -712,6 +764,18 @@
         {
           "kind": "mise-config",
           "sha256": "58b02b45e63ceee43007f7b17821f628a43bfe7d06d78e6b7b5352051931cb00"
+        },
+        {
+          "kind": "package-manifest",
+          "sha256": "05e9c9bdff13392ef263f3bc5395a3f134613e064abb36294c93e78eb40b9438"
+        },
+        {
+          "kind": "js-lock",
+          "sha256": "f9bd13eaec7440f021e572f957873197e973d704087491acabc5c2d988c2c531"
+        },
+        {
+          "kind": "mise-config",
+          "sha256": "b7d2c1dddbb0f3823e6c9674b803f8d6e4804f67e0e910c828182e95e1a79930"
         }
       ]
     },
@@ -841,6 +905,18 @@
         {
           "kind": "mise-config",
           "sha256": "58b02b45e63ceee43007f7b17821f628a43bfe7d06d78e6b7b5352051931cb00"
+        },
+        {
+          "kind": "package-manifest",
+          "sha256": "f6ad4c5118da7a1555f4d4160680abb90b01fea0bb7f70349a0e2c6cef3b7819"
+        },
+        {
+          "kind": "js-lock",
+          "sha256": "f9bd13eaec7440f021e572f957873197e973d704087491acabc5c2d988c2c531"
+        },
+        {
+          "kind": "mise-config",
+          "sha256": "b7d2c1dddbb0f3823e6c9674b803f8d6e4804f67e0e910c828182e95e1a79930"
         }
       ]
     },
@@ -894,6 +970,10 @@
         {
           "kind": "cargo-lock",
           "sha256": "252059318ffce20f1e6d465855483f09f2d8df8f8ab20ab1ef1b31407620648a"
+        },
+        {
+          "kind": "cargo-lock",
+          "sha256": "78091a48f79a36b7f06a67431e64d0f41ba53d62358d60c222e8b59e967f6557"
         }
       ]
     },
@@ -963,6 +1043,14 @@
         {
           "kind": "python-lock",
           "sha256": "f5cbf74c8101a256f35170433bac77cdf7b03c63ae93998bdbc6060e4303da64"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "3da8ee0aa16b90c5b126dc7649d496bd3893460891b5d505b5646dd758be5775"
+        },
+        {
+          "kind": "python-lock",
+          "sha256": "7a5e194e3b626dd63a521159c3702e571694a737231c65681b9971a5bd83564d"
         }
       ]
     },
@@ -996,6 +1084,10 @@
         {
           "kind": "runtime-config",
           "sha256": "4277edcf35aa7536d52747914413ca0cd0da459cce3e5b7c33378dd800fc7249"
+        },
+        {
+          "kind": "runtime-config",
+          "sha256": "9e5be2ab5414c304fc0936fd938c52a4153ca813a71ad0f7544bc1dfb5aca70f"
         }
       ]
     },
@@ -1153,6 +1245,18 @@
         {
           "kind": "mise-config",
           "sha256": "58b02b45e63ceee43007f7b17821f628a43bfe7d06d78e6b7b5352051931cb00"
+        },
+        {
+          "kind": "package-manifest",
+          "sha256": "995e960178a88fcb647d3f238050711ab08008a3221422d9db1ca02138e7e9c0"
+        },
+        {
+          "kind": "js-lock",
+          "sha256": "f9bd13eaec7440f021e572f957873197e973d704087491acabc5c2d988c2c531"
+        },
+        {
+          "kind": "mise-config",
+          "sha256": "b7d2c1dddbb0f3823e6c9674b803f8d6e4804f67e0e910c828182e95e1a79930"
         }
       ]
     }
@@ -9011,6 +9115,14 @@
           ]
         },
         {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "0.3.108",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "0.3.106",
@@ -14267,6 +14379,14 @@
           ]
         },
         {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "1.0.6",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.0.4",
@@ -16094,6 +16214,14 @@
           ]
         },
         {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "2.0.24",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.0.69",
@@ -16161,6 +16289,14 @@
           "profile": "native-reproduction",
           "role": "locked",
           "version": "2.0.21",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "2.0.24",
           "platforms": [
             "all"
           ]
@@ -17694,6 +17830,14 @@
           ]
         },
         {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "1.30.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.26.1",
@@ -18086,6 +18230,14 @@
           ]
         },
         {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "0.2.131",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "0.2.129",
@@ -18129,6 +18281,14 @@
           "profile": "native-reproduction",
           "role": "locked",
           "version": "0.4.80",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "0.4.81",
           "platforms": [
             "all"
           ]
@@ -18182,6 +18342,14 @@
           ]
         },
         {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "0.2.131",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "0.2.129",
@@ -18230,6 +18398,14 @@
           ]
         },
         {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "0.2.131",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "0.2.129",
@@ -18273,6 +18449,14 @@
           "profile": "native-reproduction",
           "role": "locked",
           "version": "0.2.130",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "0.2.131",
           "platforms": [
             "all"
           ]
@@ -18361,6 +18545,14 @@
           "profile": "native-reproduction",
           "role": "locked",
           "version": "0.3.107",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "native-reproduction",
+          "role": "locked",
+          "version": "0.3.108",
           "platforms": [
             "all"
           ]
@@ -21452,6 +21644,14 @@
           "platforms": [
             "windows"
           ]
+        },
+        {
+          "profile": "extractor-marker",
+          "role": "tool",
+          "version": "b13710",
+          "platforms": [
+            "windows"
+          ]
         }
       ],
       "fixIds": [],
@@ -22085,6 +22285,14 @@
           "platforms": [
             "all"
           ]
+        },
+        {
+          "profile": "web-native",
+          "role": "tool",
+          "version": "1.4.0",
+          "platforms": [
+            "all"
+          ]
         }
       ],
       "fixIds": [],
@@ -22143,6 +22351,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "tool",
+          "version": "0.180.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "tool",
           "version": "0.162.1",
@@ -22186,6 +22402,14 @@
           "profile": "web-native",
           "role": "tool",
           "version": "0.179.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "tool",
+          "version": "0.180.0",
           "platforms": [
             "all"
           ]
@@ -22621,6 +22845,14 @@
         {
           "profile": "mobile-studio",
           "role": "tool",
+          "version": "1.101.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "tool",
           "version": "1.99.0",
           "platforms": [
             "all"
@@ -22632,6 +22864,14 @@
           "version": "1.90",
           "platforms": [
             "all"
+          ]
+        },
+        {
+          "profile": "native-reproduction",
+          "role": "observed",
+          "version": "1.100.1",
+          "platforms": [
+            "windows"
           ]
         },
         {
@@ -22653,17 +22893,17 @@
         {
           "profile": "web-native",
           "role": "tool",
-          "version": "1.99.0",
+          "version": "1.101.0",
           "platforms": [
             "all"
           ]
         },
         {
-          "profile": "native-reproduction",
-          "role": "observed",
-          "version": "1.100.1",
+          "profile": "web-native",
+          "role": "tool",
+          "version": "1.99.0",
           "platforms": [
-            "windows"
+            "all"
           ]
         }
       ],
@@ -23361,6 +23601,14 @@
           "platforms": [
             "all"
           ]
+        },
+        {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "3.1197.0",
+          "platforms": [
+            "all"
+          ]
         }
       ],
       "fixIds": [],
@@ -23635,6 +23883,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -23678,6 +23934,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -23739,6 +24003,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -23782,6 +24054,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -23843,6 +24123,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -23886,6 +24174,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -23947,6 +24243,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -23990,6 +24294,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -24051,6 +24363,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -24094,6 +24414,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -24155,6 +24483,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -24198,6 +24534,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -24259,6 +24603,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -24302,6 +24654,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -24973,6 +25333,14 @@
           "platforms": [
             "all"
           ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.0.8",
+          "platforms": [
+            "all"
+          ]
         }
       ],
       "fixIds": [],
@@ -25535,6 +25903,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "5.20261223.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "development",
           "version": "5.20261104.1",
@@ -25586,6 +25962,14 @@
           "profile": "web-native",
           "role": "development",
           "version": "5.20261217.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "development",
+          "version": "5.20261223.1",
           "platforms": [
             "all"
           ]
@@ -25650,6 +26034,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "5.20261217.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "5.20261223.1",
           "platforms": [
             "all"
           ]
@@ -29545,6 +29937,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "0.164.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "0.156.0",
@@ -29577,6 +29977,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "0.164.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "0.156.0",
@@ -29604,6 +30012,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "0.163.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "0.164.0",
           "platforms": [
             "all"
           ]
@@ -33961,6 +34377,22 @@
           ]
         },
         {
+          "profile": "catalog-verifier",
+          "role": "reference",
+          "version": "1.98.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "catalog-verifier",
+          "role": "reference",
+          "version": "1.99.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
           "profile": "host-runtime",
           "role": "development",
           "version": "1.89.0",
@@ -34004,6 +34436,14 @@
           "profile": "host-runtime",
           "role": "locked",
           "version": "1.98.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.99.0",
           "platforms": [
             "all"
           ]
@@ -34028,6 +34468,14 @@
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.98.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.99.0",
           "platforms": [
             "all"
           ]
@@ -34073,19 +34521,11 @@
           ]
         },
         {
-          "profile": "catalog-verifier",
-          "role": "reference",
-          "version": "1.98.0",
-          "platforms": [
-            "windows"
-          ]
-        },
-        {
-          "profile": "catalog-verifier",
-          "role": "reference",
+          "profile": "web-native",
+          "role": "locked",
           "version": "1.99.0",
           "platforms": [
-            "windows"
+            "all"
           ]
         }
       ],
@@ -35675,6 +36115,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -35707,6 +36155,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -35734,6 +36190,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "android"
           ]
@@ -35779,6 +36243,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -35811,6 +36283,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -35838,6 +36318,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "android"
           ]
@@ -35883,6 +36371,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "macos"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -35915,6 +36411,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "macos"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -35942,6 +36446,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "macos"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "macos"
           ]
@@ -35987,6 +36499,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "macos"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36019,6 +36539,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "macos"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36046,6 +36574,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "macos"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "macos"
           ]
@@ -36123,6 +36659,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36155,6 +36699,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36182,6 +36734,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "linux"
           ]
@@ -36227,6 +36787,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36259,6 +36827,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36286,6 +36862,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "linux"
           ]
@@ -36331,6 +36915,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36363,6 +36955,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36390,6 +36990,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "linux"
           ]
@@ -36435,6 +37043,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36467,6 +37083,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36494,6 +37118,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "linux"
           ]
@@ -36539,6 +37171,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36571,6 +37211,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36598,6 +37246,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "linux"
           ]
@@ -36643,6 +37299,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36675,6 +37339,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36702,6 +37374,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "linux"
           ]
@@ -36747,6 +37427,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36779,6 +37467,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -36806,6 +37502,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "linux"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "linux"
           ]
@@ -36875,6 +37579,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.3.4",
@@ -36899,6 +37611,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.3.4",
@@ -36918,6 +37638,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "all"
           ]
@@ -36963,6 +37691,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -36995,6 +37731,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -37022,6 +37766,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "windows"
           ]
@@ -37067,6 +37819,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -37099,6 +37859,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -37126,6 +37894,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "windows"
           ]
@@ -40990,6 +41766,14 @@
         },
         {
           "profile": "host-runtime",
+          "role": "development",
+          "version": "6.4.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
           "role": "locked",
           "version": "6.1.2",
           "platforms": [
@@ -41013,6 +41797,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "6.4.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "development",
           "version": "6.2.1",
@@ -41038,6 +41830,14 @@
         },
         {
           "profile": "mobile-studio",
+          "role": "development",
+          "version": "6.4.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
           "role": "locked",
           "version": "6.2.1",
           "platforms": [
@@ -41061,6 +41861,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "6.4.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "development",
           "version": "6.2.1",
@@ -41086,6 +41894,14 @@
         },
         {
           "profile": "web-native",
+          "role": "development",
+          "version": "6.4.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "locked",
           "version": "6.2.1",
           "platforms": [
@@ -41104,6 +41920,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "6.3.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "6.4.0",
           "platforms": [
             "all"
           ]
@@ -41398,6 +42222,14 @@
         },
         {
           "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
           "role": "runtime",
           "version": "1.7.18",
           "platforms": [
@@ -41445,6 +42277,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "runtime",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.7.17",
@@ -41494,6 +42334,14 @@
         },
         {
           "profile": "web-native",
+          "role": "locked",
+          "version": "1.7.32",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "runtime",
           "version": "1.7.17",
           "platforms": [
@@ -41536,6 +42384,14 @@
           "profile": "web-native",
           "role": "runtime",
           "version": "1.7.31",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "runtime",
+          "version": "1.7.32",
           "platforms": [
             "all"
           ]
@@ -41790,6 +42646,14 @@
         },
         {
           "profile": "host-runtime",
+          "role": "locked",
+          "version": "4.0.0-rc.5",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
           "role": "runtime",
           "version": "4.0.0-rc.2",
           "platforms": [
@@ -41805,6 +42669,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "runtime",
+          "version": "4.0.0-rc.5",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "development",
           "version": "4.0.0-rc.4",
@@ -41814,8 +42686,24 @@
         },
         {
           "profile": "web-native",
+          "role": "development",
+          "version": "4.0.0-rc.5",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "locked",
           "version": "4.0.0-rc.4",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "4.0.0-rc.5",
           "platforms": [
             "all"
           ]
@@ -41880,6 +42768,14 @@
           "profile": "catalog-verifier",
           "role": "patch-evidence",
           "version": "1.1.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "catalog-verifier",
+          "role": "patch-evidence",
+          "version": "1.3.0",
           "platforms": [
             "windows"
           ]
@@ -41958,6 +42854,14 @@
         },
         {
           "profile": "web-native",
+          "role": "development",
+          "version": "1.4.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "locked",
           "version": "1.0.0-beta.27",
           "platforms": [
@@ -42005,9 +42909,17 @@
           ]
         },
         {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.4.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "catalog-verifier",
           "role": "patch-evidence",
-          "version": "1.3.0",
+          "version": "1.4.0",
           "platforms": [
             "windows"
           ]
@@ -43146,6 +44058,14 @@
         },
         {
           "profile": "host-runtime",
+          "role": "locked",
+          "version": "4.2.2",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
           "role": "runtime",
           "version": "4.0.6",
           "platforms": [
@@ -43185,6 +44105,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "runtime",
+          "version": "4.2.2",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "4.1.2",
@@ -43226,6 +44154,14 @@
         },
         {
           "profile": "mobile-studio",
+          "role": "locked",
+          "version": "4.2.2",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
           "role": "runtime",
           "version": "4.1.2",
           "platforms": [
@@ -43265,6 +44201,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "runtime",
+          "version": "4.2.2",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "4.1.2",
@@ -43306,6 +44250,14 @@
         },
         {
           "profile": "web-native",
+          "role": "locked",
+          "version": "4.2.2",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "runtime",
           "version": "4.1.2",
           "platforms": [
@@ -43340,6 +44292,14 @@
           "profile": "web-native",
           "role": "runtime",
           "version": "4.2.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "runtime",
+          "version": "4.2.2",
           "platforms": [
             "all"
           ]
@@ -44487,6 +45447,14 @@
           "platforms": [
             "all"
           ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "4.13.28",
+          "platforms": [
+            "all"
+          ]
         }
       ],
       "fixIds": [],
@@ -44587,6 +45555,14 @@
         {
           "profile": "web-native",
           "role": "development",
+          "version": "0.10.71",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "development",
           "version": "0.9.104",
           "platforms": [
             "all"
@@ -44636,6 +45612,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "0.10.60",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "0.10.71",
           "platforms": [
             "all"
           ]
@@ -45052,6 +46036,14 @@
           "profile": "host-runtime",
           "role": "locked",
           "version": "2.0.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "2.0.2",
           "platforms": [
             "all"
           ]
@@ -47917,6 +48909,14 @@
           "platforms": [
             "all"
           ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "2.5.0",
+          "platforms": [
+            "all"
+          ]
         }
       ],
       "fixIds": [],
@@ -47930,6 +48930,14 @@
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.7.2",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.7.3",
           "platforms": [
             "all"
           ]
@@ -48061,6 +49069,14 @@
           "platforms": [
             "all"
           ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.26.0",
+          "platforms": [
+            "all"
+          ]
         }
       ],
       "fixIds": [],
@@ -48157,6 +49173,14 @@
           "platforms": [
             "all"
           ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.13.1",
+          "platforms": [
+            "all"
+          ]
         }
       ],
       "fixIds": [],
@@ -48186,6 +49210,14 @@
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.44.4",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.45.0",
           "platforms": [
             "all"
           ]
@@ -48559,6 +49591,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "1.2.16",
@@ -48591,6 +49631,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "1.6.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "1.2.16",
@@ -48618,6 +49666,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "1.5.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "1.6.0",
           "platforms": [
             "all"
           ]
@@ -48856,6 +49912,14 @@
         },
         {
           "profile": "web-native",
+          "role": "locked",
+          "version": "5.2.1",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "runtime",
           "version": "4.0.7",
           "platforms": [
@@ -48890,6 +49954,14 @@
           "profile": "web-native",
           "role": "runtime",
           "version": "5.1.2",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "runtime",
+          "version": "5.2.1",
           "platforms": [
             "all"
           ]
@@ -49583,6 +50655,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "8.2.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "locked",
           "version": "7.5.22",
@@ -49615,6 +50695,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "8.2.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "locked",
           "version": "7.5.22",
@@ -49642,6 +50730,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "8.1.9",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "8.2.0",
           "platforms": [
             "all"
           ]
@@ -50035,6 +51131,14 @@
         {
           "profile": "host-runtime",
           "role": "locked",
+          "version": "1.4.12",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
+          "role": "locked",
           "version": "1.4.7",
           "platforms": [
             "all"
@@ -50068,6 +51172,14 @@
           "profile": "host-runtime",
           "role": "runtime",
           "version": "1.4.11",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
+          "role": "runtime",
+          "version": "1.4.12",
           "platforms": [
             "all"
           ]
@@ -50606,6 +51718,14 @@
         },
         {
           "profile": "host-runtime",
+          "role": "development",
+          "version": "8.4.6",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "host-runtime",
           "role": "locked",
           "version": "8.3.5",
           "platforms": [
@@ -50661,6 +51781,14 @@
           ]
         },
         {
+          "profile": "host-runtime",
+          "role": "locked",
+          "version": "8.4.6",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "mobile-studio",
           "role": "development",
           "version": "8.3.6",
@@ -50718,6 +51846,14 @@
         },
         {
           "profile": "mobile-studio",
+          "role": "development",
+          "version": "8.4.6",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
           "role": "locked",
           "version": "8.3.6",
           "platforms": [
@@ -50773,6 +51909,14 @@
           ]
         },
         {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "8.4.6",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "web-native",
           "role": "development",
           "version": "8.3.6",
@@ -50830,6 +51974,14 @@
         },
         {
           "profile": "web-native",
+          "role": "development",
+          "version": "8.4.6",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "locked",
           "version": "8.3.6",
           "platforms": [
@@ -50880,6 +52032,14 @@
           "profile": "web-native",
           "role": "locked",
           "version": "8.4.5",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "8.4.6",
           "platforms": [
             "all"
           ]
@@ -51230,6 +52390,14 @@
         },
         {
           "profile": "catalog-verifier",
+          "role": "patch-evidence",
+          "version": "4.176.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "catalog-verifier",
           "role": "reference",
           "version": "4.151.0",
           "platforms": [
@@ -51334,6 +52502,14 @@
         },
         {
           "profile": "web-native",
+          "role": "development",
+          "version": "4.177.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "web-native",
           "role": "locked",
           "version": "4.158.0",
           "platforms": [
@@ -51389,9 +52565,17 @@
           ]
         },
         {
+          "profile": "web-native",
+          "role": "locked",
+          "version": "4.177.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
           "profile": "catalog-verifier",
           "role": "patch-evidence",
-          "version": "4.176.2",
+          "version": "4.177.0",
           "platforms": [
             "windows"
           ]
@@ -51916,6 +53100,14 @@
           "profile": "mobile-studio",
           "role": "locked",
           "version": "5.1.0",
+          "platforms": [
+            "all"
+          ]
+        },
+        {
+          "profile": "mobile-studio",
+          "role": "locked",
+          "version": "5.1.1",
           "platforms": [
             "all"
           ]
@@ -54626,6 +55818,14 @@
         },
         {
           "profile": "extractor-docling",
+          "role": "locked",
+          "version": "2.159.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
           "role": "observed",
           "version": "2.132.0",
           "platforms": [
@@ -54652,6 +55852,14 @@
           "profile": "extractor-docling",
           "role": "observed",
           "version": "2.159.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "2.159.2",
           "platforms": [
             "windows"
           ]
@@ -54700,6 +55908,14 @@
           "profile": "extractor-docling",
           "role": "runtime",
           "version": "2.159.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "runtime",
+          "version": "2.159.2",
           "platforms": [
             "windows"
           ]
@@ -54778,6 +55994,14 @@
         },
         {
           "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "0.9.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
           "role": "observed",
           "version": "0.5.7",
           "platforms": [
@@ -54804,6 +56028,14 @@
           "profile": "extractor-mineru",
           "role": "observed",
           "version": "0.8.9",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "0.9.2",
           "platforms": [
             "windows"
           ]
@@ -56626,6 +57858,14 @@
         },
         {
           "profile": "extractor-docling",
+          "role": "locked",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
           "role": "observed",
           "version": "2.17.1",
           "platforms": [
@@ -56641,6 +57881,14 @@
           ]
         },
         {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
           "profile": "extractor-mineru",
           "role": "locked",
           "version": "2.16.2",
@@ -56666,6 +57914,14 @@
         },
         {
           "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
           "role": "observed",
           "version": "2.17.1",
           "platforms": [
@@ -56676,6 +57932,14 @@
           "profile": "extractor-mineru",
           "role": "observed",
           "version": "2.18.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "2.18.2",
           "platforms": [
             "windows"
           ]
@@ -56706,6 +57970,14 @@
         },
         {
           "profile": "retrieval-benchmark",
+          "role": "environment",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
           "role": "observed",
           "version": "2.16.2",
           "platforms": [
@@ -56724,6 +57996,14 @@
           "profile": "retrieval-benchmark",
           "role": "observed",
           "version": "2.18.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
+          "role": "observed",
+          "version": "2.18.2",
           "platforms": [
             "windows"
           ]
@@ -56930,6 +58210,14 @@
         },
         {
           "profile": "extractor-docling",
+          "role": "locked",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
           "role": "observed",
           "version": "2.17.1",
           "platforms": [
@@ -56945,6 +58233,14 @@
           ]
         },
         {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
           "profile": "extractor-mineru",
           "role": "locked",
           "version": "2.16.2",
@@ -56970,6 +58266,14 @@
         },
         {
           "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
           "role": "observed",
           "version": "2.17.1",
           "platforms": [
@@ -56980,6 +58284,14 @@
           "profile": "extractor-mineru",
           "role": "observed",
           "version": "2.18.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "2.18.2",
           "platforms": [
             "windows"
           ]
@@ -57010,6 +58322,14 @@
         },
         {
           "profile": "retrieval-benchmark",
+          "role": "environment",
+          "version": "2.18.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
           "role": "observed",
           "version": "2.16.2",
           "platforms": [
@@ -57028,6 +58348,14 @@
           "profile": "retrieval-benchmark",
           "role": "observed",
           "version": "2.18.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
+          "role": "observed",
+          "version": "2.18.2",
           "platforms": [
             "windows"
           ]
@@ -58010,8 +59338,24 @@
         },
         {
           "profile": "extractor-docling",
+          "role": "locked",
+          "version": "3.5.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
           "role": "observed",
           "version": "3.5.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "3.5.2",
           "platforms": [
             "windows"
           ]
@@ -58362,6 +59706,14 @@
         },
         {
           "profile": "extractor-docling",
+          "role": "locked",
+          "version": "4.17.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
           "role": "observed",
           "version": "4.13.0",
           "platforms": [
@@ -58372,6 +59724,14 @@
           "profile": "extractor-docling",
           "role": "observed",
           "version": "4.15.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "4.17.0",
           "platforms": [
             "windows"
           ]
@@ -59194,6 +60554,14 @@
         },
         {
           "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "4.5.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
           "role": "observed",
           "version": "4.0.10",
           "platforms": [
@@ -59212,6 +60580,14 @@
           "profile": "extractor-mineru",
           "role": "observed",
           "version": "4.4.6",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "4.5.2",
           "platforms": [
             "windows"
           ]
@@ -59244,6 +60620,14 @@
           "profile": "extractor-mineru",
           "role": "runtime",
           "version": "4.4.6",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "runtime",
+          "version": "4.5.2",
           "platforms": [
             "windows"
           ]
@@ -60350,12 +61734,60 @@
     },
     {
       "ecosystem": "pypi",
+      "name": "onnxruntime-ep-webgpu",
+      "uses": [
+        {
+          "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "0.6.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "0.6.0",
+          "platforms": [
+            "windows"
+          ]
+        }
+      ],
+      "fixIds": [],
+      "holdIds": []
+    },
+    {
+      "ecosystem": "pypi",
       "name": "onnxruntime-gpu",
       "uses": [
         {
           "profile": "extractor-docling",
           "role": "observed",
           "version": "1.30.0",
+          "platforms": [
+            "windows"
+          ]
+        }
+      ],
+      "fixIds": [],
+      "holdIds": []
+    },
+    {
+      "ecosystem": "pypi",
+      "name": "onnxruntime-windowsml",
+      "uses": [
+        {
+          "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "1.30.1.202610302006",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "1.30.1.202610302006",
           "platforms": [
             "windows"
           ]
@@ -62330,6 +63762,14 @@
         },
         {
           "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "7.2.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
           "role": "observed",
           "version": "7.2.2",
           "platforms": [
@@ -63010,8 +64450,24 @@
         },
         {
           "profile": "extractor-docling",
+          "role": "locked",
+          "version": "2.21.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
           "role": "observed",
           "version": "2.21.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "2.21.1",
           "platforms": [
             "windows"
           ]
@@ -63034,8 +64490,24 @@
         },
         {
           "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "2.21.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
           "role": "observed",
           "version": "2.21.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "2.21.1",
           "platforms": [
             "windows"
           ]
@@ -63058,8 +64530,24 @@
         },
         {
           "profile": "retrieval-benchmark",
+          "role": "environment",
+          "version": "2.21.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
           "role": "observed",
           "version": "2.21.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
+          "role": "observed",
+          "version": "2.21.1",
           "platforms": [
             "windows"
           ]
@@ -64410,6 +65898,14 @@
         },
         {
           "profile": "extractor-docling",
+          "role": "locked",
+          "version": "2026.12.23",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
           "role": "observed",
           "version": "2026.12.10",
           "platforms": [
@@ -64428,6 +65924,14 @@
           "profile": "extractor-docling",
           "role": "observed",
           "version": "2026.12.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "2026.12.23",
           "platforms": [
             "windows"
           ]
@@ -64474,6 +65978,14 @@
         },
         {
           "profile": "extractor-marker",
+          "role": "locked",
+          "version": "2026.12.23",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-marker",
           "role": "observed",
           "version": "2026.11.25",
           "platforms": [
@@ -64500,6 +66012,14 @@
           "profile": "extractor-marker",
           "role": "observed",
           "version": "2026.12.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-marker",
+          "role": "observed",
+          "version": "2026.12.23",
           "platforms": [
             "windows"
           ]
@@ -64554,6 +66074,14 @@
         },
         {
           "profile": "extractor-mineru",
+          "role": "locked",
+          "version": "5.2.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
           "role": "observed",
           "version": "5.0.1",
           "platforms": [
@@ -64564,6 +66092,14 @@
           "profile": "extractor-mineru",
           "role": "observed",
           "version": "5.1.3",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-mineru",
+          "role": "observed",
+          "version": "5.2.0",
           "platforms": [
             "windows"
           ]
@@ -64827,7 +66363,23 @@
         {
           "profile": "extractor-docling",
           "role": "locked",
+          "version": "2026.12.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "locked",
           "version": "2026.9.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "extractor-docling",
+          "role": "observed",
+          "version": "2026.12.2",
           "platforms": [
             "windows"
           ]
@@ -64867,6 +66419,14 @@
         {
           "profile": "retrieval-benchmark",
           "role": "environment",
+          "version": "2026.12.2",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
+          "role": "environment",
           "version": "2026.6.3",
           "platforms": [
             "all"
@@ -64876,6 +66436,14 @@
           "profile": "retrieval-benchmark",
           "role": "environment",
           "version": "2026.9.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
+          "role": "observed",
+          "version": "2026.12.2",
           "platforms": [
             "windows"
           ]
@@ -66354,6 +67922,14 @@
         },
         {
           "profile": "retrieval-benchmark",
+          "role": "environment",
+          "version": "1.0.1",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
           "role": "observed",
           "version": "0.23.3",
           "platforms": [
@@ -66364,6 +67940,14 @@
           "profile": "retrieval-benchmark",
           "role": "observed",
           "version": "1.0.0",
+          "platforms": [
+            "windows"
+          ]
+        },
+        {
+          "profile": "retrieval-benchmark",
+          "role": "observed",
+          "version": "1.0.1",
           "platforms": [
             "windows"
           ]
